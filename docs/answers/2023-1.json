@@ -1,0 +1,68 @@
+{
+  "year": 2023,
+  "question": 1,
+  "status": "verified",
+  "answer": "類型論は，パーソナリティを典型的な型に分類し，どの型に近いかで個人を全体的に捉える立場である．例えばユングは，外界の対象を重視する外向型と，内的な主観を重視する内向型という態度の違いに注目した．さらに，思考・感情・感覚・直観のうち，その人において優勢な心理機能も考慮して類型を論じた．類型によれば，特徴のまとまりを簡潔に把握できる．反面，同じ型の人同士にも違いがあり，どの型にも明確に当てはまらない人を無理に分類すると，個人差を見落とす．\n特性論は，行動や感情などに比較的持続して現れる心理的傾向を特性とし，各特性を連続的な次元で捉え，その程度と組合せによって個人差を記述する立場である．代表的なビッグファイブでは，外向性，協調性，誠実性，神経症傾向，経験への開放性の五つの次元を用いる．このモデルは，質問紙などで得た特性の評定データを因子分析し，関連し合う特徴を少数の次元に整理する研究から発展した．例えば，外向性が同程度の二人でも，一方は計画的に課題に取り組む傾向が強く，もう一方は弱いという誠実性の違いを記述できる．こうして各特性を比較し，行動の傾向の予測にも役立てる．ただし，得点だけでは行動を生じさせた状況や動機，パーソナリティが形成された過程まで説明できない．\n両者は特徴の捉え方が異なるが，特性の組合せをもとに典型像を求めることもできる．",
+  "character_count": 574,
+  "rubric": [
+    "類型論の特徴として，全体的な型を用いる見方を説明し，代表例と類型内の個人差を表しにくい点を示したか．",
+    "特性論の特徴として，複数の比較的安定した心理的傾向を連続的な次元の程度・組合せとして捉える見方を説明し，代表例と長所・限界を示したか．",
+    "両者の見方の相違を明確にし，対立しかないと誤解したり，類型や特性だけで個人を断定したりしていないか．"
+  ],
+  "sources": [
+    {
+      "title": "放送大学大学院 2023年度 臨床心理学プログラム 筆記試験問題",
+      "url": "https://www.ouj.ac.jp/gakuin/about/past-question/2023/2023MSrinsyou.pdf#page=2",
+      "locator": "PDF 2ページ目（冊子1ページ），第1問と解答要領",
+      "supports": "類型論と特性論の各特徴を説明する要求と600字制限．"
+    },
+    {
+      "title": "APA Dictionary of Psychology, personality type",
+      "url": "https://dictionary.apa.org/personality-type",
+      "locator": "項目本文（2018年更新）",
+      "supports": "パーソナリティに関わる傾向や行動などの特徴を基準に分類すること．ユングの内向・外向や機能類型は一例．"
+    },
+    {
+      "title": "C. G. Jung (1921/1923), Psychological Types",
+      "url": "https://psychclassics.yorku.ca/Jung/types",
+      "locator": "Chapter X, A. Introduction，B.(I)・C.(I) The General Attitude of Consciousness，B.(III) The Peculiarities of the Basic Psychological Functions in the Extraverted Attitude, 1 Thinking・3 Feeling・6 Sensation・8 Intuition（英訳本文）",
+      "supports": "外界の対象と主観のうち何を重視するかという態度類型と，思考・感情・感覚・直観のうち優勢な心理機能による類型．歴史的理論として説明し，現代的な外向性得点と同一視しない．"
+    },
+    {
+      "title": "APA Dictionary of Psychology, personality trait",
+      "url": "https://dictionary.apa.org/personality-trait",
+      "locator": "項目本文（2018年更新）",
+      "supports": "繰り返される行動・感情・態度に基づいて推定される比較的安定した内的特徴．行動の記述と予測に用いるが，近接する原因や人格の発達過程には別の概念が必要．"
+    },
+    {
+      "title": "American Psychological Association TOPSS (2014), Personality",
+      "url": "https://www.apa.org/ed/precollege/topss/lessons/personality.pdf#page=33",
+      "locator": "PDF 33–36ページ（冊子27–30頁），Lesson 4, I A–J",
+      "supports": "特性の連続的な程度と組合せ，ビッグファイブの五次元，誠実性に関わる自己規律・課題遂行の傾向（I.H.c），型への単純化による程度差の欠落（I.J）．具体例は執筆者の架空例．類型の実在を一律に否定する資料としては用いない．"
+    },
+    {
+      "title": "Goldberg (1990), An Alternative “Description of Personality”: The Big-Five Factor Structure",
+      "url": "https://projects.ori.org/lrg/pdfs_papers/goldberg.big-five-factorsstructure.jpsp.1990.pdf",
+      "locator": "Journal of Personality and Social Psychology, 59, pp.1216–1229, pp.1216–1217 Introduction/The Big Five/Study 1 Method",
+      "supports": "特性記述語の評定と因子分析を用いて五因子の構造を調べた研究．第4因子の感情安定性は神経症傾向と逆向きで，第5因子の名称にも幅がある．"
+    },
+    {
+      "title": "Gerlach, Farb, Revelle & Amaral (2018), A robust data-driven approach identifies four personality types across four large data sets",
+      "url": "https://amaral.northwestern.edu/media/publication_pdfs/2018_NHB_Personality-types.pdf",
+      "locator": "Nature Human Behaviour, 2, pp.735–742, PDF 1–3頁，Methods: Kernel density estimation",
+      "supports": "五因子モデルを用いた多次元特性得点の分布から代表的なまとまりを調べる研究例．類型の構成に特性を利用できるが，四類型が全ての人に当てはまると主張しない．"
+    }
+  ],
+  "public_answer_comparison": [],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1回：特性論での連続的な次元と個人差を明示し，誠実性の具体例を加えた．ユングの原著第10章の態度と各心理機能を照合した．",
+      "第2回：因子分析を用いた研究の説明がビッグファイブの発展を指すこと，分析対象が特性の評定データであることを明示した．",
+      "第3回：類型と特性の定義・特徴，代表例・限界，歴史的理論と現代モデルの区別，特性から典型像を求める方法を検証した．必須修正なしのため同じ本文を採用した．",
+      "最終確認：同じ574字について独立AI査読者2名が再評価し，学習用の100点基準で両者99点．重大な誤り・必須論点欠落・未解決の重要反論なし．大学公式の採点や合格予測ではない．",
+      "所持教材本文・人間の専門家による確認は未実施．古典的類型と現代の連続的特性は区別し，架空の人物の例を実際の個人の診断・評価として扱わない．"
+    ],
+    "answer_sha256": "6c277d9d1307b3cf0040e86a54f45cea506a9b8f38a4b353ef0ef7161e4e4ba4"
+  }
+}
