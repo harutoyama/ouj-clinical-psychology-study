@@ -460,7 +460,17 @@
           "exam_match": {
             "2025-5": "direct"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 899.98625,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "3c6f018d6271b7cd95c1c8b1eb6eac48e2c08472c4d254dac85eb978ff9504aa"
         },
         {
           "episode": 3,
