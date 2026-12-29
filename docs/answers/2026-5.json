@@ -1,0 +1,90 @@
+{
+  "year": 2026,
+  "question": 5,
+  "status": "verified",
+  "answer": "リサーチクエスチョン（研究の問い）とは，何を明らかにするかを，資料の収集・分析で検討できる形にした問いである．例えば「学生相談」は研究テーマであり，「初めて学生相談を利用した学生は，予約に至る過程をどう経験したか」が研究の問いである．仮説は問いへの暫定的な答えであり，問い自体とは異なる．\n臨床実践の疑問や先行研究の未解明点から出発し，文献を調べて問いを絞る．問いに基づき，対象，資料の収集・分析方法を決める．結果を問いに照らして解釈し，答えられた部分と残る疑問を報告して次の研究につなげる．\nよい問いは焦点が明確で，臨床・学術上の意義がある．新規性には既存知見の確認・反証・拡張も含まれる．研究者の関心に沿い，時間・資源・協力者の面で実施可能であることも重要である．心理臨床では援助者との関係から協力を断りにくいことがある．十分な説明と同意，参加の拒否・撤回による援助上の不利益の防止，心理的負担の軽減とプライバシーの保護を図れる計画かを吟味する．\n体験の意味を探る問いでは方向のある仮説を置かずに聞き取りを始め，予想外の語りも検討できる．途中で問いを絞り直す場合は変更の理由と過程を報告し，研究計画も変更するなら，必要な倫理審査・再同意を経て実施する．一方，予約方法の変更が利用率を高めるかを問うなら，従来方式と新方式で学年等の差を調整し，各条件の対象学生に占める同じ期間内の利用者の割合を比べる．",
+  "character_count": 598,
+  "rubric": [
+    "R1　その研究で何を明らかにするかという検討可能な問いと定義し，テーマ及び仮説と区別しているか．",
+    "R2　臨床実践や文献から問いを具体化し，対象・資料・方法・分析，結果の解釈から次の問いまでの位置づけを示しているか．",
+    "R3　明確さ，既存知見の確認・反証・拡張を含む新規性，学術・臨床上の意義，関心，実行可能性，心理臨床固有の倫理的配慮（説明と同意，拒否・撤回による不利益の防止，心理的負担，個人情報の保護）を示しているか．",
+    "R3　問いの種類に応じて方法を選ぶことを，探索的な質的研究と効果を検討する研究の具体例に結びつけているか．質的研究の問いの焦点化と変更の透明性・必要な倫理手続，効果の問いと対象・期間・比較条件・測定の対応を示しているか．"
+  ],
+  "sources": [
+    {
+      "id": "Q",
+      "title": "放送大学大学院 2026年度 臨床心理学プログラム筆記試験問題",
+      "url": "https://www.ouj.ac.jp/gakuin/about/past-question/2026/26_M3h.pdf#page=3",
+      "locator": "PDF 2頁（紙面1頁）共通字数指示，3頁（紙面2頁）第5問",
+      "supports": "研究の問いの定義，研究プロセスにおける位置づけ，特徴の論述を求める．"
+    },
+    {
+      "id": "S1",
+      "title": "Cummings, S. R., Browner, W. S., & Hulley, S. B. (2013). Conceiving the Research Question and Developing the Study Plan. Designing Clinical Research, 4th ed., Chapter 2, pp.14–22.",
+      "url": "https://fenix.iseg.ulisboa.pt/downloadFile/844558074133221/Huelley_etal_2013_Chpt2.pdf",
+      "locator": "pp.14–15，図2.1；pp.17–19，表2.1（FINER）",
+      "supports": "研究の問いと関心領域の区別，問いと研究計画，実行可能性・関心・新規性（追試を含む）・倫理・学術／実践上の意義．大学公開の該当章PDFで確認．"
+    },
+    {
+      "id": "S2",
+      "title": "Tully, M. P. (2014). Research: Articulating Questions, Generating Hypotheses, and Choosing Study Designs. Canadian Journal of Hospital Pharmacy, 67(1), 31–34.",
+      "url": "https://www.cjhp-online.ca/index.php/cjhp/article/download/1320/1857#page=1",
+      "locator": "pp.31–33，Turning curiosity into questions；Types of research questions；Deciding whether to answer a research question；Generating aims and hypotheses；Choosing the study design．出版社掲載PDF本文（同一原著のPMC：https://pmc.ncbi.nlm.nih.gov/articles/PMC3952905/）",
+      "supports": "臨床上の着想を具体化し，文献で絞り込むこと，問いから研究方法や仮説を選ぶこと，記述・関連・因果の区別．臨床薬学の資料であり，すべての研究に方向仮説や対照群を必須とする根拠ではない．"
+    },
+    {
+      "id": "S3",
+      "title": "Research Methods in Psychology – 2nd Canadian Edition (2015). Scientific Research in Psychology.",
+      "url": "https://opentextbc.ca/researchmethods/chapter/scientific-research-in-psychology/",
+      "locator": "A Model of Scientific Research in Psychology，図1.1前後",
+      "supports": "観察や実践上の問題，文献から研究の問いを生み，研究・分析・結論・公表を経て次の問いにつなげる循環．"
+    },
+    {
+      "id": "S4",
+      "title": "APA Handbook of Research Methods in Psychology, 2nd ed., Vol. 1, Introduction: Objectives of Psychological Research and Their Relations to Research Methods.",
+      "url": "https://www.apa.org/pubs/books/3841231-sample-pages.pdf#page=20",
+      "locator": "序章 Finding the Method That Fits the Question（PDF19–20頁），Interpretive Research／Causal Explanatory Research（PDF20–22頁）；Experimental and quasi-experimental designs（PDF23–24頁，紙面xxxiii–xxxiv）",
+      "supports": "問いに適合する測定・資料収集・研究デザイン・分析を選び，倫理と対象者にも配慮する研究計画．参加者の体験の意味を探索する問いと，原因・効果を検討する問いの異なるデザインを支える．効果を検討する比較では群の事前の違いが結果を説明しないようにする必要がある．無作為割付と準実験における別の均衡化手法を区別する．"
+    },
+    {
+      "id": "S5",
+      "title": "日本心理学会「付録4 倫理チェックリスト（2022年10月現在）」",
+      "url": "https://psych.or.jp/manual/manual11/",
+      "locator": "問2–4・7",
+      "supports": "研究の説明と自由な離脱，必要に応じた代替手段，負担やリスクとその対処，プライバシーの保護．学会の投稿時チェック項目であり，すべての研究に適用される一律の法的義務ではない．"
+    },
+    {
+      "id": "S6",
+      "title": "Korstjens, I., & Moser, A. (2017). Series: Practical guidance to qualitative research. Part 2: Context, research questions and designs. European Journal of General Practice, 23(1), 274–279.",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/13814788.2017.1375090#page=1",
+      "locator": "Research questions（特にpp.275–276，問いの焦点化に関する節）；Designing qualitative studies，What is my role as a researcher?（pp.277–278）．DOI 10.1080/13814788.2017.1375090．出版社PDFと同一原著のPMC PDF（https://pmc.ncbi.nlm.nih.gov/articles/PMC8816399/pdf/#page=1）を本文で照合",
+      "supports": "体験の意味を探る開かれた問い，探索過程に応じた一定範囲での焦点化，変更理由・過程の報告，問いに適合した研究法，研究者の関係性が与える影響．根本的な問いの変更は別研究になることを区別するプライマリ・ケアの質的研究の解説．"
+    },
+    {
+      "id": "S7",
+      "title": "American Psychological Association. Ethical Principles of Psychologists and Code of Conduct (2017 effective version).",
+      "url": "https://www.apa.org/ethics/code/principles.pdf#page=13",
+      "locator": "Standards 8.01–8.02（PDF12–13頁），8.04(a)（PDF13頁）",
+      "supports": "対象者への研究目的・方法・リスク説明と同意，参加拒否・撤回の権利，援助関係や教育関係等にある対象者の拒否・撤回に伴う不利益防止．米国の職業倫理規定であり日本の法令ではない．"
+    },
+    {
+      "id": "S8",
+      "title": "日本心理学会『倫理規程』",
+      "url": "https://psych.or.jp/wp-content/uploads/2017/09/rinri_kitei.pdf#page=11",
+      "locator": "§2.1.1 研究一般，項目2–5・8–10（冊子10–12頁）；§2.1.5 臨床研究，項目2・5・7–8・12（冊子20–22頁）",
+      "supports": "研究計画の倫理的検討，承認と説明・同意，参加の自由，負担・個人情報への配慮．研究計画変更の事前承認と変更内容を説明して参加継続の意思を確認すること．臨床研究では治療・介入に関わる研究者が参加を断る権利を確保し，比較条件設定で援助を受ける権利にも配慮する．"
+    }
+  ],
+  "public_answer_comparison": [],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1回：新規性に既存知見の確認・反証・拡張も含め，臨床関係での拒否・撤回の不利益防止と研究計画変更時の必要な倫理手続を具体化した．",
+      "第2回：効果を問う例の従来方式・新方式，学年等の差の調整，対象学生に占める同期間の利用割合を明示した．",
+      "第3回：公式設問とS1–S8原典の該当本文を双方の独立査読で照合した．必須修正なしのため第3稿本文を維持した．",
+      "最終確認：同一598字版を独立したAI査読者2名が再評価し，学習用基準で双方100/100点．大学の公式解答・採点ではない．",
+      "所持印刷教材本文・人間専門家による確認なし．自作の方法例の比較・調整は因果効果の確定を意味しない．"
+    ],
+    "answer_sha256": "fed6625cf71d6c1d17e4882b510cf063c46a001c577257ccb6c4c3e4aa8c32eb"
+  }
+}
