@@ -1,0 +1,74 @@
+{
+  "year": 2020,
+  "question": 5,
+  "status": "verified",
+  "answer": "観察法とは，人の行動や発言を直接または録音・録画から捉え，目的に沿って系統的に記録・分析する研究方法である．日常場面での自然観察のほか，課題や場面を設定する方法もある．目的は行動の生起状況を明らかにし，仮説を形成・検討することである．頻度や持続時間を量的に測定したり，やり取りの経過を質的に記述したりする．幼児の遊びでは，自己報告に頼らず，誘う行動と相手の反応から交流の過程を調べられる．\n留意点は，誰をいつどこで観察するかを定め，何を一回の行動と数えるかなど記録基準を明確にすることである．観察者の期待による偏りを抑えるため，可能なら観察者に研究仮説を知らせず，訓練した複数の観察者が同じ場面を独立に記録して一致度を点検する．高い一致度は記録の正確さを保証しない．観察されることで参加者の行動が変わり得るため，環境に慣れる時間を取る．観察事実と心理状態の推測を区別する．自然観察で関連が見られても，それだけでは因果関係を確定できない．他の場面への一般化にも注意する．\n倫理面では，参加者に目的・記録の扱い・参加中断の自由を説明し，原則として事前に文書で同意を得る．説明を工夫しても本人が自由意思で参加を判断できない場合は代諾者の同意を得て，本人の意思も尊重する．記録を厳重に管理し，公表に際して同意を得て，本人が特定されないよう配慮する．",
+  "character_count": 568,
+  "rubric": [
+    "研究の観察法を一定の手続きによる行動資料の取得・分析として定義し，自然場面に限らないことを説明したか．",
+    "行動の生起状況，頻度・持続時間等の量的な測定，経過・相互作用の質的記述と仮説形成・検討という目的を，自己報告にない利点と関連づけて述べたか．",
+    "観察者の偏りの対策（可能なら仮説を知らせない），観察単位・対象抽出，独立評定と一致度の限界，参加者の反応性，心理状態の推測・因果・一般化の限界，参加意思・代諾・プライバシーへの配慮を具体的な対策や理由と結びつけたか．"
+  ],
+  "sources": [
+    {
+      "title": "放送大学大学院 修士課程・臨床心理学プログラム 2020年度筆記試験問題",
+      "url": "https://www.ouj.ac.jp/doc/gakuin/about/2020rinsyo.pdf#page=2",
+      "locator": "PDF 2枚目（冊子p.1）第5問および冒頭の字数指示",
+      "supports": "定義，研究目的，留意点の三要求と600字制限．大学による解答と採点基準の記載はない．"
+    },
+    {
+      "title": "Heyman, Lorber, Eddy & West (2014), Behavioral Observation and Coding. Handbook of Research Methods in Social and Personality Psychology, 2nd ed., Ch.14",
+      "url": "https://tessawestlab.com/documents/West_Chapter_2014_Behavioral%20observation%20and%20coding.pdf",
+      "locator": "著者公開原稿本文 pp.2–4（What is Behavioral Observation?，Why Use This Research Method?），pp.4–7（Observational Settings），pp.10–11（Experimental Manipulation），pp.15–16（Behavioral Observation Coding Systems，Coding Units），pp.20–22（Training Observers，Interrater Agreement）",
+      "supports": "関心場面の行動・発言を直接または録音録画から系統的に記録する方法，個人と他者の行動の関係・経過の検討，自己報告を補う情報，行動の単位・抽出方法．実験でも測定技法として使える．幼児同士の遊びは独自の説明例． p.2冒頭の仮説を生成・検討する行動観察の意義，pp.20–22の観察者訓練における仮説の非提示，記録規則と観察者間一致の点検を確認．可能な研究デザインでの偏り軽減策として述べる．"
+    },
+    {
+      "title": "Research Methods in Psychology, §6.5 Observational Research",
+      "url": "https://pressbooks.bccampus.ca/rmip3amed/chapter/6-5-observational-research/",
+      "locator": "What Is Observational Research?，Naturalistic Observation，Structured Observation",
+      "supports": "非実験的観察による記述，目的に応じた対象・場面・時刻の抽出，観察されることへの反応性と慣れ，独立評定と観察者間一致，外的妥当性の限界．環境への慣れが反応性の完全消失を保証するわけではない． 質的資料・量的資料・混合資料のいずれを用いる研究もある．"
+    },
+    {
+      "title": "Lerman et al. (2010), Applying signal-detection theory to the study of observer accuracy and bias in behavioral assessment. Journal of Applied Behavior Analysis, 43(2), 195–213",
+      "url": "https://files.eric.ed.gov/fulltext/EJ889211.pdf",
+      "locator": "pp.195–196（抄録・序論），pp.207–211（実験3・考察）",
+      "supports": "独立観察者の一致は正確さと同義ではない．模擬的な行動観察課題で研究者からのフィードバック等が記録を偏らせた．期待する情報の提示だけで必ず偏るとする結果ではなく，観察者への影響を管理する必要性の根拠とする．"
+    },
+    {
+      "title": "公益社団法人 日本心理学会「倫理綱領及び行動規範」",
+      "url": "https://psych.or.jp/about/",
+      "locator": "第3項「説明と同意」，第4項「守秘義務」，第5項「公表に伴う責任」，注3",
+      "supports": "協力者の中断・放棄の自由，原則として事前説明と同意，厳重な情報管理，公表時の了解・特定防止．事前説明が不可能な研究についての注3も確認し，例外を無視した一律の法的義務とはしない． 代諾が必要な場合の代理人の同意と，中断の自由，原則として文書による同意を確認．"
+    },
+    {
+      "title": "公益社団法人 日本心理学会「倫理規程」",
+      "url": "https://psych.or.jp/wp-content/uploads/2017/09/rinri_kitei.pdf#page=11",
+      "locator": "第2章2.1.1 研究一般，PDF11–12頁（冊子11–12頁）3–7，9–12；2.1.4 フィールド研究，PDF18–20頁（冊子18–20頁）4–6，12–15",
+      "supports": "倫理審査，説明・自由意思・原則文書同意，説明方法を工夫しても自由意思による参加判断ができない場合の代諾者への説明・同意，事前に全情報を開示できない場合の原則として事前の倫理審査承認と事後の説明，匿名化・録画等の記録の管理．原則を技術的に回避する説明ではない．"
+    },
+    {
+      "title": "American Psychological Association, Ethical Principles of Psychologists and Code of Conduct",
+      "url": "https://www.apa.org/ethics/code",
+      "locator": "3.10 Informed Consent (b), (d)；8.01 Institutional Approval；8.02–8.03 Informed Consent to Research / Recording",
+      "supports": "法的に同意能力のない者についても適切な説明と本人の参加への賛意を得る努力をし，選好・最善の利益を考慮し，必要な代理同意を得るという補足根拠．日本のすべての研究で同一の法的義務を課すという意味ではない．"
+    }
+  ],
+  "public_answer_comparison": [
+    {
+      "title": "心理系大学院試験のためのララブロ（2022年11月13日），2020年度第5問の練習答案",
+      "url": "https://clinicalpsy.hatenadiary.com/entry/2022/11/13/164620",
+      "summary": "発話による回答が難しい対象者にも観察が使える点や，行動と内面の区別を学習上の論点として評価する．ただし，それだけを主目的とするのは狭すぎ，直接観察すれば記録が正確になると一般化できない．独自答案は観察対象・記録基準，観察者の偏り，反応性を具体化した．大学の公式正答ではなく本文を転載していない．"
+    }
+  ],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1回：研究の目的に量的測定・質的記述と仮説の形成・検討を明示し，観察者の期待による偏りや，説明・同意・代諾に関する留意点を補った．",
+      "第2回：596字から568字に整理し，仮説を知らせない相手は観察者であること，自然観察だけでは因果を確定できないことを明示した．日本心理学会倫理規程の参照頁を原本と照合して修正した．",
+      "第3回：設問の三要求，観察者と参加者への影響の違い，記録の一致度と正確さの区別，参加者の意思尊重を原典に照合した．必須の修正がないため同じ本文を採用した．",
+      "最終確認：同じ568字の答案を2つのAI査読役が独立に再評価．サイト独自の100点基準で99点・98点．重大な誤り，必須要求の欠落，未解決の重要な反論なし．大学の採点や合格予測ではない．",
+      "所持する教科書本文と人間の専門家による確認は未実施．参照した学会の規範を，すべての研究に共通する法的な要件とみなさない．他者の答案は非公式の学習資料として比較し，本文は転載していない．"
+    ],
+    "answer_sha256": "f8cb90884b7cccf895b2d35e543f77fdd09b8145f9bd9eb987d81dd812926599"
+  }
+}
