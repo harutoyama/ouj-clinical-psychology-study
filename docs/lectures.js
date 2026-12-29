@@ -270,8 +270,7 @@ const lectureLibrary = (() => {
     list(model, lesson.rubric);
     if (isText(lesson.verification?.method)) {
       const verification = detail(reader, '教材の確認範囲');
-      verification.append(element('p', lesson.verification.method));
-      if (textArray(lesson.verification.revision_notes)) list(verification, lesson.verification.revision_notes);
+      verification.append(element('p', '公式過去問と公開専門資料をもとに作成した非公式の学習教材です。'));
     }
     const sources = detail(reader, '講義の参考資料');
     for (const source of lesson.sources) {

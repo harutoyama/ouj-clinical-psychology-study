@@ -46,7 +46,10 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         reader.locator("summary",has_text="参考答案・自己採点").click()
         expect(reader.get_by_text(d["model"],exact=True)).to_be_visible()
         reader.locator("summary",has_text="教材の確認範囲").click()
-        expect(reader.get_by_text(d["verification"]["method"],exact=True)).to_be_visible()
+        expect(reader.get_by_text("公式過去問と公開専門資料をもとに作成した非公式の学習教材です。",exact=True)).to_be_visible()
+        expect(reader.get_by_text(d["verification"]["method"],exact=True)).to_have_count(0)
+        for note in d["verification"].get("revision_notes", []):
+            expect(reader.get_by_text(note,exact=True)).to_have_count(0)
         reader.get_by_role("link",name="2020年度 問5 →").click()
         expect(page.locator("#questionMeta")).to_have_text("2020年度　/　問5")
         reader.locator("input[type=checkbox]").check()

@@ -13,7 +13,8 @@ lesson = {
     "chapter": "第1章", "text":"身近な例を使う。\n\n説明する。", "practice":"説明する",
     "model":"学習のための回答例。", "rubric":["正しい説明"], "sources":[],
     "key_points": ["短い要点"], "glossary":[{"term":"用語","meaning":"平易な説明"}],
-    "audio":"01.mp3", "credit":"VOICEVOX Nemo"
+    "audio":"01.mp3", "credit":"VOICEVOX Nemo",
+    "verification":{"method":"内部レビューのテスト文", "revision_notes":["内部の修正履歴"], "audio":"声種と技術のテスト文"}
 }
 manifest = {
     "books":[{"id":"psychology","title":"心理学概論","edition":2024,
@@ -52,6 +53,10 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         page.locator("#lectureReader summary",has_text="600字の練習問題").click()
         page.locator("#lectureReader summary",has_text="参考答案・自己採点").click()
         expect(page.get_by_text("学習のための回答例。")).to_be_visible()
+        page.locator("#lectureReader summary",has_text="教材の確認範囲").click()
+        expect(page.get_by_text("公式過去問と公開専門資料をもとに作成した非公式の学習教材です。",exact=True)).to_be_visible()
+        for internal in ("内部レビューのテスト文","内部の修正履歴","声種と技術のテスト文"):
+            expect(page.locator("#lectureReader").get_by_text(internal,exact=True)).to_have_count(0)
         audio=page.locator("#lectureReader audio")
         page.wait_for_function("document.querySelector('#lectureReader audio').duration>90")
         download=page.locator("#lectureReader").get_by_role("link", name="MP3を保存")
