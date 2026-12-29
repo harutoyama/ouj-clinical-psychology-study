@@ -1,0 +1,65 @@
+{
+  "year": 2025,
+  "question": 2,
+  "status": "verified",
+  "answer": "複数の心理検査の結果は，本人の困り事や知りたいことに沿ってまとめ，その意味を本人と確かめながら返す．得点や回答，検査者が観察した行動，成育歴や現病歴について本人が語ったことなど，事実や情報を出所が分かる形で整理する．検査間で一致する点だけでなく，食い違う点にも着目し，課題の内容や当日の体調，普段の生活場面に照らして意味を考える．\nたとえば，作業が時間内に終わらないと悩む人が，時間制限のある課題で何度も答えを見直し，得点も低かったとする．その姿に接して検査者が「失敗を恐れているのだろうか」と感じたなら，その臨床的主観は行動の意味を探る手掛かりになる．見直したことは観察した事実だが，失敗への不安は検査者の仮説にすぎない．\n結果を返す面接では，「時間を区切った課題では何度も答えを見直していましたね．時間制限のない別の課題では，一問ずつ正確に答えていました．見直していたとき，何を考えていましたか」と尋ねる．本人が「初めての手順で，やり方を確かめたかった」と話せば，不安の表れと決めず，手順を確かめる行動だったという見方も示し，本人の実感に合うか尋ねる．こうして本人の体験と検査者の見方を突き合わせる間主観的理解によって，臨床的主観の一面性を補う．普段も似た場面があるかを聞き，初めての作業では先に手順を確認するなど，本人が試したい工夫を一緒に考える．",
+  "character_count": 575,
+  "rubric": [
+    "R1　事実や情報の出所を示し，所見の一致・不一致と生活背景を依頼目的に沿って統合したか．",
+    "R2　検査者の臨床的主観を解釈の手掛かりとして用い，直接の観察と仮説を区別したか．",
+    "R3　間主観的理解によって検査者の一面的な見方を補う過程を，本人の語りと見立ての再検討によって示したか．",
+    "R4　本人への結果の返し方を平易な説明，受け止めの確認，強みの活用や工夫の共同検討に結びつけたか．"
+  ],
+  "sources": [
+    {
+      "title": "放送大学大学院 2025年度 臨床心理学プログラム 筆記試験問題",
+      "url": "https://www.ouj.ac.jp/gakuin/about/past-question/2025/25_M3h.pdf#page=2",
+      "locator": "PDF2頁（冊子1頁），第2問と冒頭の解答要領",
+      "supports": "設問原本の画像で，指定語と補完関係，複数検査をまとめ本人に返すという課題，600字以内の条件を確認．公式配点・正答の根拠ではない．"
+    },
+    {
+      "title": "日本臨床心理士会『医療保健領域における心理職の業務』改訂第2版（2019年6月23日）",
+      "url": "https://www.jsccp.jp/suggestion/sug/pdf/iryogyoumu20211011.pdf#page=10",
+      "locator": "PDF2頁の版表示・最終頁の奥付，1-5「心理検査によるアセスメント」①，③，④，⑤（冊子5–6頁／PDF9–10頁）",
+      "supports": "複数検査の組合せと成育歴等の情報，実施中の状態観察，日常生活と照合した解釈，本人の自己理解と生活の目標に資する結果説明．医療領域の実務資料．"
+    },
+    {
+      "title": "American Psychological Association (2020). APA Guidelines for Psychological Assessment and Evaluation",
+      "url": "https://www.apa.org/about/policy/guidelines-psychological-assessment-evaluation.pdf#page=14",
+      "locator": "Guideline 1, Application，冊子p.10（PDF14頁），Integration of data, Interpretation, Reporting results",
+      "supports": "複数資料の統合，資料が一致しないときの評価，思い込みによる解釈の偏り，受け手に理解できる言葉で評価目的に即して報告すること．日本語指定語を定義する資料ではない．"
+    },
+    {
+      "title": "橋本朋広．放送大学 教員紹介",
+      "url": "https://www.ouj.ac.jp/faculty/hashimoto-tomohiro.html",
+      "locator": "「メッセージ」欄",
+      "supports": "当事者として臨床場面を見る臨床家自身の視点をも振り返るという立場．当該問題の出題者見解や大学による解説ではない．"
+    },
+    {
+      "title": "American Psychological Association. APA Dictionary of Psychology: intersubjectivity (2018)",
+      "url": "https://dictionary.apa.org/intersubjectivity",
+      "locator": "見出し intersubjectivity，定義本文",
+      "supports": "主観的体験の共有，および治療者と本人の関係への適用が概念的な根拠．検査結果を返す際の具体的手順を定める資料ではない．"
+    },
+    {
+      "title": "Aschieri, F., van Emmerik, A. A. P., Wibbelink, C. J. M., & Kamphuis, J. H. (2023). Collaborative Assessment Methods",
+      "url": "https://www.therapeuticassessment.com/docs/Collaborative_Assessment_Methods.pdf#page=8",
+      "locator": "Psychotherapy Skills and Methods That Work，pp.405–406（特にp.406，PDF8頁）．DOI: 10.1093/oso/9780197611012.003.0014",
+      "supports": "検査の所見と行動観察を統合し，本人が検査者の見方に賛成・修正・反対できる説明の過程を述べる．本文中の課題・会話・工夫は当資料の症例でなく，手順を示す自作例．"
+    }
+  ],
+  "public_answer_comparison": [],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1ラリー：資料の書誌を照合し，本人の問いを冒頭に置き，異なる課題の観察と臨床的主観を区別した．",
+      "第2ラリー：本人の説明を踏まえて別の見方を提示し，実感に合うか尋ねる過程を明記した．",
+      "第3ラリー・最終：原典を再照合し，575字の同一版を維持．独立AI査読の最終評価はB98/100，C99/100（学習用基準）．"
+    ],
+    "answer_sha256": "6eba8737953484c7aae05bdcaa66df9e85b24480ea58beae4d2f3b9900339a86",
+    "final_scores": {
+      "B": 98,
+      "C": 99
+    }
+  }
+}
