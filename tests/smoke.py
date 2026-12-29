@@ -31,7 +31,7 @@ with sync_playwright() as p, TemporaryDirectory() as tmp:
         page.locator("#answer").fill("根拠を確認する。")
         page.locator("#stage").select_option("reviewed")
         page.reload()
-        page.locator("#questions button").nth(4).click()
+        expect(page.locator("#questionMeta")).to_have_text("2026年度　/　問5")
         expect(page.locator("#answer")).to_have_value("根拠を確認する。")
         expect(page.locator("#reviewText")).to_have_text("うち復習済み 1問")
         page.locator("#answer").fill("あ"*601)
