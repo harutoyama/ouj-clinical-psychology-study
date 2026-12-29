@@ -7,6 +7,14 @@ const lectureLibrary = (() => {
   const allowedBooks = ['psychology', 'clinical', 'development', 'counselling'];
   const validId = id => typeof id === 'string' && /^(psychology|clinical|development|counselling)-\d{2}$/u.test(id);
   const padded = number => String(number).padStart(2, '0');
+  // A verified audio digest is the release identifier for the matching lesson and audio.
+  const mediaVersion = item => typeof item.audio_sha256 === 'string' && /^[0-9a-f]{64}$/u.test(item.audio_sha256)
+    ? item.audio_sha256 : null;
+  const versioned = (path, item) => {
+    const version = mediaVersion(item);
+    return version ? path + '?v=' + version : path;
+  };
+
   const element = (tag, value, className) => {
     const node = document.createElement(tag);
     if (value !== undefined) node.textContent = value;
@@ -175,6 +183,8 @@ const lectureLibrary = (() => {
         !data.glossary.every(entry => isText(entry.term) && isText(entry.meaning))))) throw Error('bad lesson');
     if (data.audio !== null && data.audio !== undefined &&
       (data.audio !== padded(item.episode) + '.mp3' || !isText(data.credit))) throw Error('bad audio');
+    const version = mediaVersion(item);
+    if (version && (data.audio_sha256 !== version || !data.audio)) throw Error('lesson version mismatch');
     return data;
   }
 
@@ -186,7 +196,7 @@ const lectureLibrary = (() => {
     const audio = document.createElement('audio');
     audio.preload = 'metadata';
     audio.controls = true;
-    audio.src = './lectures/' + chosen.id + '/' + lesson.audio;
+    audio.src = versioned('./lectures/' + chosen.id + '/' + lesson.audio, episode);
     audio.setAttribute('aria-label', lesson.title + 'の音声');
     parent.append(audio);
     const bar = element('div', undefined, 'lesson-controls');
@@ -313,7 +323,7 @@ const lectureLibrary = (() => {
     refreshOptions();
     $('lectureReader').replaceChildren(element('p', '講義を読み込み中…'));
     try {
-      const response = await fetch('./lectures/' + book.id + '/' + padded(item.episode) + '.json');
+      const response = await fetch(versioned('./lectures/' + book.id + '/' + padded(item.episode) + '.json', item));
       if (token !== request) return;
       if (response.status === 404) {
         $('lectureReader').replaceChildren(element('h3', item.title), element('p','講義本文・音声は準備中です。'));
@@ -330,7 +340,13 @@ const lectureLibrary = (() => {
 
   async function init() {
     try {
-      const response = await fetch('./lectures/manifest.json');
+      let response;
+      try {
+        response = await fetch('./lectures/manifest.json', {cache: 'no-cache'});
+      } catch {
+        // Retain an available browser cache on network failure; local learning notes are untouched.
+        response = await fetch('./lectures/manifest.json', {cache: 'force-cache'});
+      }
       if (!response.ok) throw Error();
       books = validateManifest(await response.json());
       if (!books.length) throw Error();

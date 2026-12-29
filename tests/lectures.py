@@ -4,6 +4,7 @@ import os
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit, parse_qs
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -29,11 +30,20 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
     for width in (390,1280):
         page=browser.new_page(viewport={"width":width,"height":844})
         errors=[]
+        active={"sha":"a"*64,"mismatched": False}
         page.on("pageerror",lambda error:errors.append(str(error)))
         def route_request(route):
-            if route.request.url.endswith("manifest.json"): route.fulfill(status=200,json=manifest)
-            elif route.request.url.endswith("/01.json"): route.fulfill(status=200,json=lesson)
-            elif route.request.url.endswith("/01.mp3"):
+            requested=urlsplit(route.request.url)
+            rev=parse_qs(requested.query).get("v",[])
+            if requested.path.endswith("manifest.json"):
+                manifest["books"][0]["episodes"][0]["audio_sha256"]=active["sha"]
+                route.fulfill(status=200,json=manifest)
+            elif requested.path.endswith("/01.json"):
+                assert rev==[active["sha"]],rev
+                lesson["audio_sha256"]="a"*64 if active["mismatched"] else active["sha"]
+                route.fulfill(status=200,json=lesson)
+            elif requested.path.endswith("/01.mp3"):
+                assert rev==[active["sha"]],rev
                 route.fulfill(status=200,path=str(root/"docs/ouj-observation-preview.mp3"),content_type="audio/mpeg")
             else: route.fulfill(status=404)
         page.route("**/lectures/**",route_request)
@@ -61,7 +71,8 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         page.wait_for_function("document.querySelector('#lectureReader audio').duration>90")
         download=page.locator("#lectureReader").get_by_role("link", name="MP3を保存")
         expect(download).to_have_attribute("download","psychology-01.mp3")
-        expect(download).to_have_attribute("href", url+"lectures/psychology/01.mp3")
+        expect(download).to_have_attribute("href", url+"lectures/psychology/01.mp3?v="+active["sha"])
+        expect(audio).to_have_attribute("src", "./lectures/psychology/01.mp3?v="+active["sha"])
         audio.evaluate("a=>a.currentTime=30")
         page.get_by_role("button",name="15秒戻る").first.click()
         assert audio.evaluate("a=>a.currentTime") < 16
@@ -76,6 +87,17 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         expect(page.locator("#lectureReader")).to_contain_text("準備中")
         page.locator("#lectureEpisode").select_option("1")
         expect(page.locator("#lectureReader input[type=checkbox]")).to_be_checked()
+        active["sha"]="b"*64
+        page.reload()
+        expect(page.locator("#lectureReader input[type=checkbox]")).to_be_checked()
+        expect(page.locator("#lectureReader audio")).to_have_attribute("src","./lectures/psychology/01.mp3?v="+active["sha"])
+        expect(page.locator("#lectureReader").get_by_role("link",name="MP3を保存")).to_have_attribute("href",url+"lectures/psychology/01.mp3?v="+active["sha"])
+        # Reject stale JSON from a mismatched release rather than pairing it with new audio.
+        active["mismatched"]=True
+        page.reload()
+        expect(page.locator("#lectureReader")).to_contain_text("講義を取得できません")
+        expect(page.locator("#lectureReader audio")).to_have_count(0)
+        active["mismatched"]=False
         page.reload()
         expect(page.locator("#lectureReader input[type=checkbox]")).to_be_checked()
         page.locator("#lectureReader input[type=checkbox]").uncheck()

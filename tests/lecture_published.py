@@ -33,7 +33,8 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         page.wait_for_function("document.querySelector('#lectureReader audio').currentTime>0.1")
         a.evaluate("a=>a.pause()")
         dl=reader.get_by_role("link",name="MP3を保存")
-        expect(dl).to_have_attribute("href",base+"lectures/psychology/01.mp3")
+        expect(dl).to_have_attribute("href",base+"lectures/psychology/01.mp3?v="+d["audio_sha256"])
+        expect(a).to_have_attribute("src","./lectures/psychology/01.mp3?v="+d["audio_sha256"])
         expect(dl).to_have_attribute("download","psychology-01.mp3")
         with page.expect_download() as event: dl.click()
         path=Path(directory)/f"saved-{width}.mp3"
