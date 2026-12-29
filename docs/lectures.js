@@ -203,8 +203,13 @@ const lectureLibrary = (() => {
       speed.append(opt);
     }
     speed.onchange = () => { audio.playbackRate = Number(speed.value); };
-    bar.append(back, next, speed);
-    parent.append(bar, element('p', lesson.credit, 'dim'));
+    const download = element('a', 'MP3を保存', 'btn');
+    download.href = audio.src;
+    download.download = id + '.mp3';
+    bar.append(back, next, speed, download);
+    parent.append(bar,
+      element('p', 'MP3を保存しておけば通信なしで聴けます。iPhoneではSafariのダウンロード先（ファイルアプリ）を確認してください。', 'dim'),
+      element('p', lesson.credit, 'dim'));
     if (lesson.credit.includes('VOICEVOX Nemo')) {
       const link = element('a', 'VOICEVOX Nemo 利用規約');
       link.href = 'https://voicevox.hiroshiba.jp/nemo/term/';
@@ -271,6 +276,11 @@ const lectureLibrary = (() => {
     paragraphs(model, lesson.model);
     list(model, lesson.rubric);
     model.append(element('p', 'サイト独自の練習問題・答案です。', 'dim'));
+    if (isText(lesson.verification?.method)) {
+      const verification = detail(reader, '教材の確認範囲');
+      verification.append(element('p', lesson.verification.method));
+      if (textArray(lesson.verification.revision_notes)) list(verification, lesson.verification.revision_notes);
+    }
     const sources = detail(reader, '講義の参考資料');
     for (const source of lesson.sources) {
       if (!source || !isText(source.title) || !isText(source.url)) continue;

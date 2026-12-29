@@ -54,6 +54,9 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         expect(page.get_by_text("学習のための回答例。")).to_be_visible()
         audio=page.locator("#lectureReader audio")
         page.wait_for_function("document.querySelector('#lectureReader audio').duration>90")
+        download=page.locator("#lectureReader").get_by_role("link", name="MP3を保存")
+        expect(download).to_have_attribute("download","psychology-01.mp3")
+        expect(download).to_have_attribute("href", url+"lectures/psychology/01.mp3")
         audio.evaluate("a=>a.currentTime=30")
         page.get_by_role("button",name="15秒戻る").first.click()
         assert audio.evaluate("a=>a.currentTime") < 16

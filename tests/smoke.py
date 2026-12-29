@@ -50,11 +50,11 @@ with sync_playwright() as p, TemporaryDirectory() as tmp:
         page.once("dialog",lambda dialog:dialog.accept())
         page.locator("#import").set_input_files(str(backup))
         expect(page.locator("#answer")).to_have_value("あ"*601)
-        media=page.locator("audio")
+        media=page.locator("#playback audio")
         expect(media).to_have_count(1)
-        page.wait_for_function("document.querySelector('audio').duration>90")
+        page.wait_for_function("document.querySelector('#playback audio').duration>90")
         assert 100 < media.evaluate("a=>a.duration") < 110
-        page.get_by_role("combobox",name="再生速度").select_option("1.5")
+        page.locator("#playback").get_by_role("combobox",name="再生速度").select_option("1.5")
         assert media.evaluate("a=>a.playbackRate")==1.5
         assert not errors, errors
         page.close()

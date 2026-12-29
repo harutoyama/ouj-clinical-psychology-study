@@ -36,7 +36,8 @@
           "exam_match": {
             "2020-5": "direct"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 899.993375
         },
         {
           "episode": 2,
