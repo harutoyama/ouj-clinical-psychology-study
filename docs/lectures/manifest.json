@@ -723,7 +723,17 @@
           "exam_match": {
             "2024-1": "direct"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "f36068df1065fc8948f1df74469ca298c34b3c016d32009e78e7aa6a2da2b87a"
         },
         {
           "episode": 11,
