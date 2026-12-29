@@ -50,11 +50,16 @@ with sync_playwright() as p, TemporaryDirectory() as tmp:
         page.once("dialog",lambda dialog:dialog.accept())
         page.locator("#import").set_input_files(str(backup))
         expect(page.locator("#answer")).to_have_value("あ"*601)
-        media=page.locator("#playback audio")
-        expect(media).to_have_count(1)
-        page.wait_for_function("document.querySelector('#playback audio').duration>90")
-        assert 100 < media.evaluate("a=>a.duration") < 110
-        page.locator("#playback").get_by_role("combobox",name="再生速度").select_option("1.5")
+        expect(page.locator("#playback")).to_have_count(0)
+        expect(page.get_by_text("試聴版",exact=False)).to_have_count(0)
+        page.locator("#lectureShelf button",has_text="心理学概論").first.click()
+        page.locator("#lectureEpisode").select_option("1")
+        media=page.locator("#lectureReader audio")
+        expect(page.locator("audio")).to_have_count(1)
+        page.wait_for_function("document.querySelector('#lectureReader audio').duration>810")
+        assert 810 < media.evaluate("a=>a.duration") < 990
+        assert media.evaluate("a=>a.src").endswith("/lectures/psychology/01.mp3")
+        page.locator("#lectureReader").get_by_role("combobox",name="再生速度").select_option("1.5")
         assert media.evaluate("a=>a.playbackRate")==1.5
         assert not errors, errors
         page.close()

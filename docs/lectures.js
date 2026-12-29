@@ -341,7 +341,7 @@ const lectureLibrary = (() => {
       const resume = chosen.episodes.find(e => e.episode === lastEpisode);
       if (lastBook === chosen.id && resume) selectEpisode(resume);
     } catch {
-      $('lectureStatus').textContent = '講義一覧は準備中です。下の試聴版で学習できます。';
+      $('lectureStatus').textContent = '講義一覧を読み込めませんでした。ページを再読み込みしてください。';
       $('lectureShelf').replaceChildren();
     }
   }
