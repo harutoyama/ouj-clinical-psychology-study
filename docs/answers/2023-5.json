@@ -1,0 +1,56 @@
+{
+  "year": 2023,
+  "question": 5,
+  "status": "verified",
+  "answer": "心理支援の前後にみられる変化を調べるとき，量的研究は変化の大きさを数値で比較し，質的研究は本人にとっての変化の意味や過程を明らかにする．例えば，不安を同じ尺度で支援の前後に測り，支援群と比較群で得点の変化が平均で何点違うかを推定し，信頼区間で推定の不確かさを示せる．ただし，得点が同じでも生活上の困難が同じとは限らない．支援群の前後差だけでは自然な回復の影響を除けず，群間差にも開始時の重症度の違いなどが影響しうる．計画時には何を測るかを定義し，対象者に適した信頼性・妥当性のある尺度を選ぶ．問いに合わせて対象者の選び方，比較条件，測定時期，推定精度に見合う人数，分析方法を決める．\n一方，質的研究では，生活がどう変わり，何を転機と感じたかを本人に語ってもらう．得点には表れない体験を生活の文脈に即して理解し，新たな仮説を得られる．ただし，特定の経験をもつ人を意図的に選んだ場合，語りに現れた経験の頻度を集団全体の割合とはみなせない．聞き手の関わり方も語りや解釈に影響する．そこで，問いに合う協力者の選び方と人数の根拠，面接の進め方，記録・分析方法を計画する．どの発言をどう解釈したかを記録し，解釈に合わない語りも検討する．両者とも，目的や方法を説明して自由意思による同意を得る．得点や面接記録は厳重に管理し，公表時には個人が特定されないようにする．",
+  "character_count": 574,
+  "rubric": [
+    "量と質のそれぞれにつき，臨床テーマに即して利点を具体的に説明したか．",
+    "量的指標と因果推論の限界，質的な目的抽出と研究者の立場がもつ意味・限界を区別したか．",
+    "各手法の対象選定・人数の根拠・収集と分析を研究上の問いに対応させ，共通の倫理的配慮を説明したか．"
+  ],
+  "sources": [
+    {
+      "title": "放送大学大学院 2023年度 臨床心理学プログラム 筆記試験問題",
+      "url": "https://www.ouj.ac.jp/gakuin/about/past-question/2023/2023MSrinsyou.pdf#page=2",
+      "locator": "PDF第2頁，冊子1頁の第5問と解答要領",
+      "supports": "二つの研究法それぞれの利点，限界・使用時の留意点，計画時の留意点を比較する．公式問題画像と600字制限を照合．"
+    },
+    {
+      "title": "Creswellほか（2011）Best Practices for Mixed Methods Research in the Health Sciences（NIH／OBSSR委嘱）",
+      "url": "https://obssr.od.nih.gov/sites/obssr/files/Best_Practices_for_Mixed_Methods_Research.pdf#page=6",
+      "locator": "冊子4–5頁「The nature of qualitative research and its evidence」「The nature of quantitative research and its evidence」",
+      "supports": "量的手法の測定・統計・群間比較，質的手法の経験の意味・文脈・過程の理解と仮説生成の特徴を照合．混合研究ガイダンスの各手法に関する解説を用い，併用を必須としない．"
+    },
+    {
+      "title": "Appelbaum ほか（2018）Journal Article Reporting Standards for Quantitative Research in Psychology",
+      "url": "https://www.apa.org/pubs/journals/releases/amp-amp0000191.pdf#page=4",
+      "locator": "American Psychologist 73, 3–25．Table 1（冊子6–8頁），Sampling procedures / Sample size, power, and precision / Measures / Psychometrics / Statistics / Discussion",
+      "supports": "計画段階の問いに合うデザイン，対象・人数・推定精度，変数定義，測定の信頼性・妥当性と分析計画．差の大きさと区間推定，測定の限界や偏り・一般化の吟味．報告基準を計画の点検に援用した．"
+    },
+    {
+      "title": "Levitt ほか（2018）Journal Article Reporting Standards for Qualitative Primary, Qualitative Meta-Analytic, and Mixed Methods Research in Psychology",
+      "url": "https://www.apa.org/pubs/journals/releases/amp-amp0000151.pdf#page=10",
+      "locator": "American Psychologist 73, 26–46．Table 1（冊子35–37頁），Participant selection / Data collection / Methodological integrity / Discussion",
+      "supports": "問いに応じた目的抽出・人数と収集法，研究者の見方や参加者との関係，データに根ざした分析，反証的データの吟味，転用範囲の記述．母集団における頻度の推定と文脈に即した知見の転用を区別する．"
+    },
+    {
+      "title": "公益社団法人日本心理学会「倫理規程」",
+      "url": "https://psych.or.jp/wp-content/uploads/2017/09/rinri_kitei.pdf#page=11",
+      "locator": "第2章，2.1.1「研究一般」第5項（11頁），第10–12項（12頁）；2.1.3「調査研究」第3–5項（15頁），第7・9・11項（16頁），第13項（17頁）．頁は冊子頁＝PDF通し頁．",
+      "supports": "説明を受けて自由に参加を決めること，質問紙の任意回答，面接調査での同意・中止の自由．収集した得点や面接記録の管理と公表時の個人特定防止を区別した．"
+    }
+  ],
+  "public_answer_comparison": [],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1回：倫理規程の該当節・頁を訂正した．量的研究の例では二群の平均変化量の差と信頼区間を取り上げ，質的研究では本人が何を転機と感じたかを扱った．",
+      "第2回：冒頭を「心理支援の前後にみられる変化」に改め，時間的な変化と支援による因果効果を区別した．",
+      "第3回：二つの研究法それぞれについて，利点，限界と使用上の注意，計画時の注意を原典と照合した．母集団の割合の推定と文脈に即した理解，情報の保管と公表も区別できており，必須修正がないため本文を維持した．",
+      "最終確認：独立したAI査読者2名が同じ574字を再採点し，学習用の100点基準で双方99点．必須論点の欠落・重大な誤り・重要な未解決反論なし．公式解答・大学の採点ではない．",
+      "所持する印刷教材の本文と人間の専門家による確認は未実施．例は研究計画を説明するための架空の比較であり，実際の治療成績ではない．"
+    ],
+    "answer_sha256": "e8660db45d2b14ce37352297bbbf1037f957a7c59d3895270c7fd6e129eccd38"
+  }
+}
