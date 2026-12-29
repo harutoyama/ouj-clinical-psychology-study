@@ -1089,7 +1089,17 @@
             "2023-3": "supporting",
             "2024-3": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "1f4faab954ce62280ff0a9c4f4bf13c03657dba59d89a3e08aa6fb4c86fb0983"
         },
         {
           "episode": 6,
