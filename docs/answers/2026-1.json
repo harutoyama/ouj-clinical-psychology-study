@@ -1,0 +1,70 @@
+{
+  "year": 2026,
+  "question": 1,
+  "status": "verified",
+  "answer": "母親に「通い始めてからおうちで困ることが増え，効果があるのかご心配なのですね」と応じる．不満に反論せず，同席の子どもにも目を向け，態度の良し悪しを論じたり，遊びを説明させたりはしない．\n遊びで言葉にしにくい気持ちを表せること，今は安心して表現できる関係を育てていることを伝える．個々の遊びや発言を報告すれば，子どもが表現を控えかねない．詳細はその場で明かさず，支援の目的や経過は改めて話すと伝える．面接初期なので改善の有無はまだ判断できず，家庭での様子も伺いたいと答える．\nなるべく子どもの耳に入らない形で，母親に急を要する安全上の心配がないか確かめ，必要なら親面接を待たず対応する．今日は母親面接がないので，今回の訴えを母親担当者に伝える範囲を母親と相談し，了解を得て私から連絡し，子どものいない相談の場を整える．子どもの面接情報は通常，事前の約束を確認し，本人に誰に何をなぜ伝えるかを分かる言葉で説明し，理解を確かめ，意向を聴いて尊重し，必要な同意を得て最小限の情報を共有する．\n次回，子どもが再会時にどう感じたかも無理なく聴く．母親担当者に家庭で困る場面・頻度・以前との違いを聴いてもらい，私の見立てと照合する．別の相談時に私からも共有できる範囲で経過を母親に説明し，子どもの体験と母親の困り事を踏まえ，家庭で試せる対応と変化の目安を相談する．次の面接で再確認し，必要なら目標や支援方針を見直す．",
+  "character_count": 598,
+  "rubric": [
+    "母親が家庭での悪化を訴え，面接の効果を疑っていることを受け止め，子どもの前で行動を評価したり遊びを説明させたりせずに応じたか．その後，子ども自身の受け止めにも耳を傾けたか．",
+    "遊びを通した表現と安心できる関係づくりを説明し，面接の細部と保護者へ説明する経過を区別したか．",
+    "改善や悪化の原因の判断を急がず，安全上急ぐ事情を確かめ，家庭で困る具体的な場面・頻度・変化を子どもの面接の見立てと照合し，支援・変化の目安と再評価，必要に応じた目標・方針の見直しを示したか．",
+    "母親の相談に関する共有の了解と，子どもの面接情報についての事前の約束・必要な同意・本人の理解と意向の尊重を区別し，別の相談の場の調整，両担当者の協働，子ども担当者による経過説明・再確認を具体化したか．"
+  ],
+  "sources": [
+    {
+      "id": "Q",
+      "title": "放送大学大学院 2026年度 臨床心理学プログラム筆記試験問題",
+      "url": "https://www.ouj.ac.jp/gakuin/about/past-question/2026/26_M3h.pdf#page=2",
+      "locator": "PDF 2ページ目（紙面1頁），共通指示・第1問",
+      "supports": "子ども担当者が一人で母子の再会に立ち会う場面，母親の問いと家庭での変化に関する母親の報告，600字制限．"
+    },
+    {
+      "id": "S1",
+      "title": "磯邉聡（2012）「相談場面における親面接のあり方をめぐって」『千葉大学教育学部研究紀要』60，79–86",
+      "url": "https://opac.ll.chiba-u.jp/da/curator/900116164/13482084_60_79.pdf#page=7",
+      "locator": "紙面p.85「臨床上のヒント」及び結びの実践上の提言",
+      "supports": "保護者の不満をすぐに退けず，親子それぞれの立場を考慮する．別担当者間で連絡を取り，見立てに基づいて面接の目的・進め方を柔軟に検討する実践上の提言．"
+    },
+    {
+      "id": "S2",
+      "title": "British Association of Play Therapists, Information for Parents and Carers",
+      "url": "https://www.bapt.info/play-therapy/information-for-parents-and-carers/",
+      "locator": "Information on Play Therapy for Parents and Carers；Timing of Play Therapy；What happens in a Play Therapy Session?；Sharing Information about Play Therapy Sessions；Why is the therapeutic relationship so important?；What can Parents/Carers do to help?",
+      "supports": "遊びは子どもの表現手段．具体的な内容を言わせず，保護者の懸念は別の場で扱う．約束した機会に全体のテーマや経過を話し，子どもにも事前に知らせる．危険に関する守秘の例外，子どもの安全を確保する必要を示す．"
+    },
+    {
+      "id": "S3",
+      "title": "Association for Play Therapy (2022), Play Therapy Best Practices",
+      "url": "https://www.a4pt.org/resource/resmgr/publications/best_practices.pdf#page=12",
+      "locator": "§C.1, pp.12–13（Respect for Privacy for Minor Clients，Client Assent，Minimal Disclosure，Treatment Teams）",
+      "supports": "子どもの私的領域と養育者への説明・必要な同意を両立する．本人の発達に応じて説明し，意向を尊重する．本人が望まない開示の臨床的必要性を再検討し，子どもの利益と目的に必要な範囲を考慮する．米国の職能団体の指針．"
+    },
+    {
+      "id": "S4",
+      "title": "一般社団法人日本臨床心理士会倫理綱領",
+      "url": "https://www.jsccp.jp/about/pdf/sta_5_rinrikouryo20170515.pdf#page=2",
+      "locator": "第1条2・6，第2条1・2，第4条1・2・4",
+      "supports": "プライバシーと連携，守秘・開示の条件，安全上の例外・緊急時の対応，保護者に加えて本人にも分かりやすい説明を尽くすこと．同会会員の倫理指針．"
+    },
+    {
+      "id": "S5",
+      "title": "Phyllis B. Post (2014), Involving parents in child-centered play therapy, Counseling Today",
+      "url": "https://www.counseling.org/publications/counseling-today-magazine/article-archive/legacy/involving-parents-in-child-centered-play-therapy",
+      "locator": "Address objectives and goals；Provide ongoing consultations",
+      "supports": "家庭の心配を観察できる場面や行動として具体化し，保護者と支援目標や経過を検討する実践例．特定学派の手順・頻度を本設問の必須条件にはしない．"
+    }
+  ],
+  "public_answer_comparison": [],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "自作参考答案・資料照合済（独立AI査読：B100／C100，学習用基準）．専門家未確認．"
+    ],
+    "answer_sha256": "7937c9c925c9efe2a49d15fb970ea9a473e4b00961e9848ef66ccc94cedeab46",
+    "final_scores": {
+      "B": 100,
+      "C": 100
+    },
+    "human_expert_reviewed": false
+  }
+}
