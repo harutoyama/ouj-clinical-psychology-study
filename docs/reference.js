@@ -94,13 +94,11 @@ const referenceAnswers = (() => {
   function render(data) {
     if (data.status === 'pending') {
       setStatus('参考答案の準備中', 'pending');
-      section.append(text('p', '大学の公式問題を開いて，自分の答案を書けます。根拠を確認した独自の参考答案は順次掲載します。'));
       return;
     }
     const verified = data.status === 'verified';
     const size = count(data.answer);
-    setStatus(verified ? '根拠照合済み・独自参考答案' : '検証中・非確定の参考答案', verified ? 'verified' : 'pending');
-    section.append(text('p', verified ? '独立した検証を経た学習用の答案例です。大学の公式解答・採点基準ではありません。' : 'まだ検証を終えていない答案です。正答として扱わないでください。', 'dim'));
+    setStatus(verified ? '根拠照合済み' : '検証中', verified ? 'verified' : 'pending');
     const score = text('p', size.raw + '字（原稿用紙換算の目安 ' + size.squares + ' / 600マス）', 'reference-count');
     if (size.squares > 600) score.classList.add('warn');
     section.append(score);

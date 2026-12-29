@@ -207,14 +207,7 @@ const lectureLibrary = (() => {
     download.href = audio.src;
     download.download = id + '.mp3';
     bar.append(back, next, speed, download);
-    parent.append(bar,
-      element('p', 'MP3を保存しておけば通信なしで聴けます。iPhoneではSafariのダウンロード先（ファイルアプリ）を確認してください。', 'dim'),
-      element('p', lesson.credit, 'dim'));
-    if (lesson.credit.includes('VOICEVOX Nemo')) {
-      const link = element('a', 'VOICEVOX Nemo 利用規約');
-      link.href = 'https://voicevox.hiroshiba.jp/nemo/term/';
-      parent.append(link);
-    }
+    parent.append(bar);
     currentPlayer = audio;
     currentPlayerId = id;
     audio.onloadedmetadata = () => {
@@ -275,7 +268,6 @@ const lectureLibrary = (() => {
     const model = detail(practice, '参考答案・自己採点の観点を見る');
     paragraphs(model, lesson.model);
     list(model, lesson.rubric);
-    model.append(element('p', 'サイト独自の練習問題・答案です。', 'dim'));
     if (isText(lesson.verification?.method)) {
       const verification = detail(reader, '教材の確認範囲');
       verification.append(element('p', lesson.verification.method));

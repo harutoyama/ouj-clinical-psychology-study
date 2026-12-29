@@ -19,7 +19,7 @@ PDFS = {
 ANCHORS = {
     2020: [
         ("視点", "情報をどう使う"),
-        ("河合隼雄", "言葉", "原文"),
+        ("河合隼雄", "言葉", "面接者"),
         ("特徴", "関係", "困りごと"),
         ("背景", "目指して", "どのように"),
         ("定義", "役割", "注意事項"),
@@ -61,6 +61,7 @@ with sync_playwright() as p:
         page = browser.new_page(viewport={"width": width, "height": 844})
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
+        page.route("https://www.ouj.ac.jp/**/*.pdf", lambda route: route.abort())
         page.goto(BASE)
         page.evaluate("Object.defineProperty(navigator,'clipboard',{value:undefined,configurable:true})")
         for year, tests in ANCHORS.items():
@@ -71,12 +72,21 @@ with sync_playwright() as p:
                 assert all(word in guide for word in expected), (year, q, guide)
                 pdf = PDFS[year] + "#page=" + ("3" if year == 2026 and q >= 4 else "2")
                 expect(page.locator("#pdf")).to_have_attribute("href", pdf)
-                assert page.locator("#work").get_by_text("このガイドは設問原文ではありません", exact=False).is_visible()
+                expect(page.get_by_text("設問（要約） · 600字以内")).to_be_visible()
+                assert not page.locator("#work").get_by_text("このガイドは設問原文ではありません", exact=False).count()
+                assert guide.endswith(("。", "か。"))
+                page.locator("#original").evaluate("(e)=>e.open=true")
+                expect(page.locator("#originalView iframe")).to_have_attribute("src",pdf)
+                expect(page.locator("#originalView iframe")).to_have_attribute("title", f"{year}年度 問{q} 放送大学の出題原文")
+                page.locator("#original").evaluate("(e)=>e.open=false")
+                expect(page.locator("#originalView iframe")).to_have_count(0)
                 if year == 2026 and q == 2:
                     assert "担当交代" not in guide and "新しい担当者" not in guide
                     assert "担当交代" not in page.locator("#questionTitle").text_content()
                 if year == 2026 and q == 4:
                     assert "地域での" not in page.locator("#questionTitle").text_content()
+        expect(page.locator("main > section").get_by_text("VOICEVOX Nemo", exact=False)).to_have_count(0)
+        expect(page.locator("footer").get_by_role("link",name="VOICEVOX Nemo")).to_be_visible()
         page.locator("#years button", has_text="2026").click()
         page.locator("#questions button").nth(1).click()
         page.locator("#answer").fill("練習用の個人答案。")
@@ -89,10 +99,10 @@ with sync_playwright() as p:
         for text in (
             "【年度・問】2026年度 問2",
             PDFS[2026] + "#page=2",
-            "【補助の学習ガイド・サイト独自】",
+            "【設問の要約】",
             "再評価を治療担当者ではなく別の心理職に依頼する理由",
             "まず公式PDF",
-            "ガイドを実際の設問と見なさない",
+            "要求の確認には要約よりも原本を優先",
             "設問の要求は未確認",
             "要求の充足・正誤の判定を保留",
             "原本の提示を依頼",
