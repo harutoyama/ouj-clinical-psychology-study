@@ -779,7 +779,17 @@
           "exam_match": {
             "2020-2": "direct"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "fa2a2dd2486dbf605f605b6c2b4149e2f92f8ad8636ec43fe7da9ce632a4bcf8"
         },
         {
           "episode": 13,
