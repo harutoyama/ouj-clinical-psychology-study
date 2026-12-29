@@ -17,8 +17,8 @@ lesson = {
 }
 manifest = {
     "books":[{"id":"psychology","title":"心理学概論","edition":2024,
-              "episodes":[{"episode":1,"title":"最初の講義","chapter":"第1章"},
-                          {"episode":2,"title":"準備中の講義","chapter":"第2章"}]},
+              "episodes":[{"episode":1,"title":"最初の講義","chapter":"第1章","priority_rank":1,"priority_tier":"A","exam_refs":["2020-05"]},
+                          {"episode":2,"title":"準備中の講義","chapter":"第2章","priority_rank":2,"priority_tier":"B"}]},
              {"id":"clinical","title":"臨床心理学概論","edition":2020,"episodes":[]}]
 }
 root=Path(__file__).resolve().parents[1]
@@ -38,8 +38,10 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         page.route("**/lectures/**",route_request)
         page.goto(url)
         expect(page.locator("#lectureShelf button")).to_have_count(2)
-        page.locator("#lectureEpisode").select_option("1")
+        page.locator("#lectureNext button").click()
         expect(page.locator("#lectureReader h3")).to_have_text(lesson["title"])
+        page.locator("#lectureReader").get_by_role("link",name="2020年度 問5 →").click()
+        expect(page.locator("#questionMeta")).to_have_text("2020年度　/　問5")
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
         page.locator("#lectureReader summary",has_text="講義の本文").click()
         expect(page.get_by_text("身近な例を使う。")).to_be_visible()
@@ -57,6 +59,7 @@ with sync_playwright() as p, TemporaryDirectory() as directory:
         assert audio.evaluate("a=>a.currentTime") < 16
         page.locator("#lectureReader input[type=checkbox]").check()
         expect(page.locator("#lectureProgress")).to_contain_text("1 / 2回")
+        expect(page.locator("#lectureNext button")).to_contain_text("優先順位 2")
         with page.expect_download() as event: page.locator("#export").click()
         backup=Path(directory)/"lecture.json"
         event.value.save_as(backup)
