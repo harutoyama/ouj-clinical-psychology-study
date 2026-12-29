@@ -422,7 +422,17 @@
             "2023-5": "direct",
             "2026-5": "direct"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 899.98725,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "49dd99dd5bde74e15df120522cb472ae83fa8a52a01f061d7cb4e19cece06dba"
         },
         {
           "episode": 2,
