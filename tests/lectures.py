@@ -1,0 +1,79 @@
+"""Test lecture features with an original study fixture, not deployed material."""
+import json
+import os
+import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from playwright.sync_api import expect, sync_playwright
+
+url = sys.argv[1].rstrip("/") + "/"
+lesson = {
+    "book_id": "psychology", "episode": 1, "title": "最初の講義",
+    "chapter": "第1章", "text":"身近な例を使う。\n\n説明する。", "practice":"説明する",
+    "model":"学習のための回答例。", "rubric":["正しい説明"], "sources":[],
+    "key_points": ["短い要点"], "glossary":[{"term":"用語","meaning":"平易な説明"}],
+    "audio":"01.mp3", "credit":"VOICEVOX Nemo"
+}
+manifest = {
+    "books":[{"id":"psychology","title":"心理学概論","edition":2024,
+              "episodes":[{"episode":1,"title":"最初の講義","chapter":"第1章"},
+                          {"episode":2,"title":"準備中の講義","chapter":"第2章"}]},
+             {"id":"clinical","title":"臨床心理学概論","edition":2020,"episodes":[]}]
+}
+root=Path(__file__).resolve().parents[1]
+with sync_playwright() as p, TemporaryDirectory() as directory:
+    kw={"executable_path":os.environ["CHROME_BIN"]} if os.environ.get("CHROME_BIN") else {}
+    browser=p.chromium.launch(**kw)
+    for width in (390,1280):
+        page=browser.new_page(viewport={"width":width,"height":844})
+        errors=[]
+        page.on("pageerror",lambda error:errors.append(str(error)))
+        def route_request(route):
+            if route.request.url.endswith("manifest.json"): route.fulfill(status=200,json=manifest)
+            elif route.request.url.endswith("/01.json"): route.fulfill(status=200,json=lesson)
+            elif route.request.url.endswith("/01.mp3"):
+                route.fulfill(status=200,path=str(root/"docs/ouj-observation-preview.mp3"),content_type="audio/mpeg")
+            else: route.fulfill(status=404)
+        page.route("**/lectures/**",route_request)
+        page.goto(url)
+        expect(page.locator("#lectureShelf button")).to_have_count(2)
+        page.locator("#lectureEpisode").select_option("1")
+        expect(page.locator("#lectureReader h3")).to_have_text(lesson["title"])
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        page.locator("#lectureReader summary",has_text="講義の本文").click()
+        expect(page.get_by_text("身近な例を使う。")).to_be_visible()
+        page.locator("#lectureReader summary",has_text="今日の要点").click()
+        expect(page.get_by_text("短い要点")).to_be_visible()
+        page.locator("#lectureReader summary",has_text="入試に必要な用語").click()
+        expect(page.get_by_text("平易な説明")).to_be_visible()
+        page.locator("#lectureReader summary",has_text="600字の練習問題").click()
+        page.locator("#lectureReader summary",has_text="参考答案・自己採点").click()
+        expect(page.get_by_text("学習のための回答例。")).to_be_visible()
+        audio=page.locator("#lectureReader audio")
+        page.wait_for_function("document.querySelector('#lectureReader audio').duration>90")
+        audio.evaluate("a=>a.currentTime=30")
+        page.get_by_role("button",name="15秒戻る").first.click()
+        assert audio.evaluate("a=>a.currentTime") < 16
+        page.locator("#lectureReader input[type=checkbox]").check()
+        expect(page.locator("#lectureProgress")).to_contain_text("1 / 2回")
+        with page.expect_download() as event: page.locator("#export").click()
+        backup=Path(directory)/"lecture.json"
+        event.value.save_as(backup)
+        assert json.loads(backup.read_text())["lectures"]["psychology-01"]["done"]
+        page.locator("#lectureEpisode").select_option("2")
+        expect(page.locator("#lectureReader")).to_contain_text("準備中")
+        page.locator("#lectureEpisode").select_option("1")
+        expect(page.locator("#lectureReader input[type=checkbox]")).to_be_checked()
+        page.reload()
+        expect(page.locator("#lectureReader input[type=checkbox]")).to_be_checked()
+        page.locator("#lectureReader input[type=checkbox]").uncheck()
+        page.once("dialog",lambda d:d.accept())
+        page.locator("#import").set_input_files(str(backup))
+        expect(page.locator("#lectureReader input[type=checkbox]")).to_be_checked()
+        page.locator("#lectureShelf button").nth(1).click()
+        expect(page.locator("#lectureEpisode")).to_be_disabled()
+        assert not errors,errors
+        page.close()
+    browser.close()
+print("Passed: lecture catalogue, playable audio, beginner explanations, resume, backups, desktop/mobile and empty courses.")
