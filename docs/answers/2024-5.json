@@ -1,0 +1,68 @@
+{
+  "year": 2024,
+  "question": 5,
+  "status": "verified",
+  "answer": "研究におけるバイアスとは，対象者の選び方，測定や分析・報告の仕方などにより，結果や解釈が系統的に偏ることである．意図的なデータ操作がなくても生じる．量的研究では真の値の過大・過小評価を招く．偶然誤差と異なり，偏りの原因を除かずに参加者を増やしても解消しない．\n例えば，新しい心理支援と通常の支援を比較する．登録担当者が次の割付先を予測でき，改善しやすそうな人の登録を新しい支援の番まで遅らせると，開始時の群の違いが支援の効果に見える（割付時の選択バイアス）．割付順を無作為に決め，登録確定まで担当者に次の割付先を知らせない（割付の秘匿）．また，支援担当者が面接で不安の程度を評定すると，改善への期待から曖昧な発言を好意的に解釈しうる（評価者バイアス）．心理支援では提供者・参加者の盲検化が難しい．評価時点・基準を両群でそろえ，可能なら割付を知らない別の人が評定する（評価者の盲検化）．評価者を盲検化できなければ限界を報告する．\nさらに，多数の尺度や評価時点から支援に有利な結果だけを選ぶと，偶然の差まで効果として強調される（選択的報告）．主要尺度，評価時点，分析方法を結果を見る前に登録（事前登録）し，差がない場合も予定した結果を報告する．結果を見て追加した分析は探索的と明示し，事前の予測の検証と区別する．質的な面接研究では研究者の先入観の影響を吟味し，相反する資料も検討して解釈過程を明示する．",
+  "character_count": 597,
+  "rubric": [
+    "研究手続・情報選択に起因する結果や解釈の系統的な偏りを定義し，意図的な不正に限らないことを示したか．",
+    "量的研究における真の値の過大・過小評価，偶然誤差との違い，原因が残れば参加者を増やすだけで解消しないという特徴を説明したか．",
+    "具体的な発生機序と対策を区別し，割付順生成と割付の秘匿，評価者バイアスと盲検化・限界，選択的報告と事前登録・予定結果の報告・探索的分析の区別を示したか．質的面接研究では先入観の影響や矛盾資料を吟味し解釈過程を明示する方針も示したか．"
+  ],
+  "sources": [
+    {
+      "title": "放送大学大学院 2024年度 臨床心理学プログラム 筆記試験問題",
+      "url": "https://www.ouj.ac.jp/gakuin/about/past-question/2024/2024MSrinsyou.pdf#page=2",
+      "locator": "物理2頁，冊子1頁，第5問と解答要領",
+      "supports": "臨床心理学研究のバイアスの意味，特徴，回避法を説明する要求を原本画像で確認．特定の種類や数の指定はない．"
+    },
+    {
+      "title": "Boutronほか，Cochrane Handbook 第7章：Considering bias and conflicts of interest among the included studies",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-07",
+      "locator": "v6.5（2024年），章最終更新2022年8月；§7.1 Introduction，§7.1.1 Why consider risk of bias?，§7.7",
+      "supports": "量的研究の系統的誤差は効果を過大・過小に見せうる．偏りは不精確さとは異なり，大規模研究で推定が精密でも残りうる．研究内の結果選択と結果の非報告も区別する．"
+    },
+    {
+      "title": "Higginsほか，Cochrane Handbook 第8章：Assessing risk of bias in a randomized trial",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+      "locator": "v6.5（2024年），章最終更新2019年10月；§8.3・8.3.2，§8.4.3，§8.6・Table 8.6.a，§8.7項目1–3，§8.8",
+      "supports": "予測可能な割付を利用した選択的登録，割付秘匿，提供者・参加者と評価者の盲検化の区別，割付を知る評価者の判断，複数時点や尺度からの結果選択を説明．RoB 2では各正式領域名を区別する．架空の心理支援例は発生機序の説明用である．"
+    },
+    {
+      "title": "Nosekほか（2018）The preregistration revolution",
+      "url": "https://psychologicalsciences.unimelb.edu.au/__data/assets/pdf_file/0007/2888098/The-preregistration-revolution.pdf",
+      "locator": "要旨，Preregistration Distinguishes Prediction and Postdiction節，選択的報告と全結果報告を扱う箇所（PDF4頁）",
+      "supports": "研究結果を見る前の計画の登録によって，あらかじめ立てた予測の検証とデータから得た探索的な知見とを区別する．事前登録だけでは結果の選択は防げず，計画に対応した報告が必要．"
+    },
+    {
+      "title": "Levitt HM, Bamberg M, Creswell JW, Frost DM, Josselson R, Suárez-Orozco C（2018）Journal Article Reporting Standards for Qualitative Primary, Qualitative Meta-Analytic, and Mixed Methods Research in Psychology",
+      "url": "https://www.apa.org/pubs/journals/releases/amp-amp0000151.pdf#page=10",
+      "locator": "American Psychologist 73(1), 26–46；Table 1（pp.35–37，PDF10–12頁）：Researcher description，Data-analytic strategies，Methodological integrity；DOI 10.1037/amp0000151",
+      "supports": "研究者の既有理解とその影響，データ収集・分析の再帰的な吟味，解釈過程の透明性，矛盾する資料・反証的な証拠の検討を示す質的研究の報告基準．全ての質的アプローチに一律の検査手順・真値の概念・盲検化を強制しない．"
+    },
+    {
+      "title": "Grant S, Mayo-Wilson E, Montgomery P, Macdonald G, Michie S, Hopewell S, Moher D（2018）CONSORT-SPI 2018 Explanation and Elaboration: guidance for reporting social and psychological intervention trials",
+      "url": "https://link.springer.com/article/10.1186/s13063-018-2735-z",
+      "locator": "Trials 19:406（2018年7月31日）；Items 6a–b，8a，9，11a–b，12b．DOI 10.1186/s13063-018-2735-z；同一出版社版PDF（https://pmc.ncbi.nlm.nih.gov/articles/PMC6066913/pdf/#page=10），UCL収載PDF（https://discovery.ucl.ac.uk/id/eprint/10054169/1/s13063-018-2735-z.pdf#page=5）",
+      "supports": "社会・心理的介入試験の報告指針．評価時点・方法の事前指定，無作為割付順の生成と秘匿，提供者・参加者の盲検化困難と面接・観察等での結果評価者の盲検化を区別し，実施できない場合の方法・期待や偏りの評価，予定結果及び探索的分析の透明な報告を扱う．心理支援を例とした本稿の具体策・限界の補助根拠であり，あらゆる研究で盲検化を必須とするものではない．"
+    }
+  ],
+  "public_answer_comparison": [
+    {
+      "title": "松田達哉（2024）2024年度第5問の解答例と解説",
+      "url": "https://note.com/tatsuyamatsuda/n/n47e0279c14c3",
+      "summary": "参加者の選び方と，研究者が自分の予想に合うデータを重く見ることを扱う非公式の解説．本稿では，標本の構成が他集団への一般化に及ぼす問題とは別に，試験内の群比較が歪む例を示し，登録・評定・報告の各段階に対策を対応づけた．"
+    }
+  ],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1回：バイアスの類型と具体策の名称を対応させ，心理支援での盲検化の限界と質的研究での解釈の吟味を加えた．",
+      "第2回：量的研究の真値を質的研究に一律に適用せず，探索的分析と検証の区別を維持．社会・心理的介入試験の報告指針CONSORT-SPI 2018を補助資料として追加した．",
+      "第3回：両査読者が定義・特徴・回避法と全出典の本文を照合した．本文変更は不要であり，同一版を採用した．",
+      "最終確認：同じ597字を独立したAI査読者2名が再評価し，学習用基準で双方100/100点．大学の公式解答・採点ではない．",
+      "心理支援の比較は自作の架空例．所持教科書本文・人間専門家による確認は未実施．"
+    ],
+    "answer_sha256": "90490eab679c086bcd5108c3f59d913a7ce17c404f88fedc0695f1c97acef43c"
+  }
+}
