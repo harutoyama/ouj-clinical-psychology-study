@@ -37,7 +37,16 @@
             "2020-5": "direct"
           },
           "status": "ready",
-          "duration_seconds": 899.993375
+          "duration_seconds": 899.994917,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "dc6c959559bc14f69f866c4fd8df6441fece70255a549ba5d7e2512c0d1bac0d"
         },
         {
           "episode": 2,

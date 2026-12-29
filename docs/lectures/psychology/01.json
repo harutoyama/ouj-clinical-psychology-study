@@ -188,7 +188,7 @@
     }
   ],
   "audio": "01.mp3",
-  "credit": "音声：VOICEVOX Nemo（女声1）・15分00秒・約5.4MB",
+  "credit": "音声：VOICEVOX Nemo（男声2）・15分00秒・約5.4MB",
   "verification": {
     "method": "独自原稿と練習答案は独立した2つのAI査読役が公開専門資料と公式過去問原本に照らして検証し，指摘を反映した．教科書本文及び人間の専門家による確認は未実施．大学の公式講義・解答ではない．",
     "initial_review_score": 95,
@@ -199,9 +199,17 @@
       "職場の権力関係，守秘及び人事評価への不使用を明記",
       "倫理同意の記録に関する説明，原典を再確認できない人事院問題を除外して直接照合できた査読論文の分類に置き換え"
     ],
-    "audio": "全31段落の入力照合・主要専門語の合成読み確認・全デコード・音量・実尺確認済み．人間の耳での確認は未実施．"
+    "audio": "男声2（ID10000）で全31段落の入力照合・既存音声と同一の合成読み・全デコード・音量・実尺を確認．人間の耳での確認は未実施．"
   },
-  "duration_seconds": 899.993375,
-  "audio_sha256": "9497e27b7c3101899ee261aba17bd5e753891067b09d58d2591cd7f89fc0d339",
-  "model_character_count": 529
+  "duration_seconds": 899.994917,
+  "audio_sha256": "dc6c959559bc14f69f866c4fd8df6441fece70255a549ba5d7e2512c0d1bac0d",
+  "model_character_count": 529,
+  "audio_voice": {
+    "engine": "VOICEVOX Nemo",
+    "version": "0.26.0",
+    "speaker_id": 10000,
+    "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+    "name": "男声2",
+    "style": "ノーマル"
+  }
 }
