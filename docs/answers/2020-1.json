@@ -1,0 +1,56 @@
+{
+  "year": 2020,
+  "question": 1,
+  "status": "verified",
+  "answer": "心理診断は，心理的な問題の特徴を明らかにし，考えられる障害や状態を鑑別して，問題の性質や背景を理解することに重点を置く．これに対して，臨床における心理アセスメントは，本人の困難とそれに関わる要因だけでなく，強みも把握し，個別の援助方針を立てることを目的とする．\n立場については，医学モデルを背景とする心理診断では，専門家が症状やその経過を手がかりに，問題の性質を判断する視点が中心となる．心理アセスメントでは，本人が何に困り，何を望んでいるのかを本人とともに確かめ，生活環境や周囲の支えも含めて理解する視点を重視する．\n運用については，両者とも面接や行動観察，必要に応じて心理検査を用いる．例えば，人前で発言できないという相談なら，心理診断では，他者の評価への不安や言葉で表現することの難しさなどが，それぞれ訴えにどう関わるかを場面ごとの様子や発達歴から検討し，所見を治療方針に生かす．心理アセスメントでは，少人数なら話せるといった強みにも注目する．複数の情報を照合して，どのような条件なら話しやすいかという仮説を立て，本人の捉え方とすり合わせる．本人が望むなら少人数で発言する機会を設けるなど，援助の方法を一緒に考え，その後の経過に応じて見立てを見直す．両者は排他的ではなく，診断的な判断も心理アセスメントに含まれうる．",
+  "character_count": 559,
+  "rubric": [
+    "目的：心理的な障害や問題の特徴の把握と鑑別を，個別の援助方針の立案と対比できる．",
+    "立場：診断的な専門判断と，本人とともに生活状況や強みを捉える視点を対比できる．",
+    "運用：共通の方法で得た情報を，診断的な判断と，仮説・支援・再評価にそれぞれどう用いるかを示せる．"
+  ],
+  "sources": [
+    {
+      "title": "放送大学大学院・2020年度臨床心理学プログラム筆記試験",
+      "url": "https://www.ouj.ac.jp/doc/gakuin/about/2020rinsyo.pdf#page=2",
+      "locator": "PDF 2頁（冊子1頁）・第1問，冒頭の解答指示",
+      "supports": "比較する二概念と三つの観点，600字の上限．答案の内容や配点の根拠ではない．"
+    },
+    {
+      "title": "田形修一（2010）「心理査定の基礎」",
+      "url": "https://www.sgu.ac.jp/sgucpc/ds8n7p0000002dgx-att/2010_tagata.pdf#page=1",
+      "locator": "『札幌学院大学心理臨床センター紀要』第10号，71–73頁「心理査定とは何か」「なぜ心理査定を行なうのか」",
+      "supports": "心理診断と医学モデルの関係，査定で健康な側面や資質も見る理由，面接・観察・検査で得た資料を集め，解釈し，支援方針の仮説を立てて伝える過程．"
+    },
+    {
+      "title": "The Pennsylvania State University，PSYCH 270：Abnormal Psychology Terms",
+      "url": "https://courses.worldcampus.psu.edu/welcome/psych270/001/content/02_lesson/02_page.html",
+      "locator": "Lesson 1，Psychodiagnosis の項",
+      "supports": "心理診断には心理的障害を記述・評価し，体系的に推論することが含まれ，分類名の決定と同義ではない．"
+    },
+    {
+      "title": "American Psychological Association（2020），APA Guidelines for Psychological Assessment and Evaluation",
+      "url": "https://www.apa.org/about/policy/guidelines-psychological-assessment-evaluation.pdf#page=21",
+      "locator": "冊子17頁，Guideline 7，Rationale・Application",
+      "supports": "目的に応じた複数の情報源と方法の統合．検査だけでなく，面接，観察，場面間の相違を考慮する．"
+    },
+    {
+      "title": "American Psychological Association（2021），APA Guidelines on Evidence-Based Psychological Practice in Health Care",
+      "url": "https://www.apa.org/about/policy/psychological-practice-health-care.pdf#page=14",
+      "locator": "冊子10頁，Guideline 3，Rationale・Application",
+      "supports": "初期評価に診断が含まれうること，目標・意向・強み・社会文化的背景を考慮すること，本人との協働，個別の結果説明，援助経過の評価．試験後に承認された臨床指針で，出題の典拠ではない．"
+    }
+  ],
+  "public_answer_comparison": [],
+  "verification": {
+    "rounds": 3,
+    "notes": [
+      "第1回：診断の目的と所見の使い道が混ざっていたため，両者を分けた．発言しにくさの架空例を用い，診断とアセスメントで何を確かめるかを具体化した．",
+      "第2回：発言時の不安と言葉で表現する難しさを，どちらか一方に決めつけない説明に直した．少人数で発言するという支援案に，本人の希望を条件として加えた．",
+      "第3回：両査読者が，目的・立場・運用の三つの比較と，二つの考え方が重なりうる点を確認した．設問と原典に照らし，必須の修正はなく，第3稿をそのまま採用した．",
+      "最終確認：同じ559字の本文を2つのAI査読役が独立に再評価した．サイト独自の100点基準で98点と99点．これは大学の採点・合格予測ではない．",
+      "教科書本文および人間の専門家による確認は未実施．公式過去問は設問の条件の確認に使い，内容の根拠には下記の専門資料を用いた．"
+    ],
+    "answer_sha256": "18d46cfac104fdc18009f1304465282c90bea49c0d152313c4361fad2b82b486"
+  }
+}
