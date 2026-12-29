@@ -1528,7 +1528,17 @@
           "exam_match": {
             "2023-2": "direct"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "34eccda60a726cb9c22248cd7454e3839dad6912a25b716aae55d4a7d4dd2109"
         },
         {
           "episode": 8,
