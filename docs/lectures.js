@@ -105,7 +105,8 @@ const lectureLibrary = (() => {
     const intro = element('option', '講義を選んでください');
     intro.value = '';
     select.replaceChildren(intro, ...chosen.episodes.map(e => {
-      const option = element('option', '第' + e.episode + '回　' + e.title +
+      const priority = ['A','B','C'].includes(e.priority_tier) ? '［' + e.priority_tier + '］' : '';
+      const option = element('option', '第' + e.episode + '回　' + priority + e.title +
         (record(chosen.id + '-' + padded(e.episode)).done ? '（済）' : ''));
       option.value = String(e.episode);
       return option;
@@ -219,6 +220,21 @@ const lectureLibrary = (() => {
     const reader = $('lectureReader');
     reader.replaceChildren(element('div','第' + lesson.episode + '回　/　' + lesson.chapter,'eyebrow'),
       element('h3', lesson.title));
+    if (['A','B','C'].includes(episode.priority_tier)) {
+      const rank = Number.isInteger(episode.priority_rank) ? '（全講義の第' + episode.priority_rank + '位）' : '';
+      reader.append(element('p', '学習の優先度：' + episode.priority_tier + rank, 'dim'));
+    }
+    const examRefs = Array.isArray(episode.exam_refs) ? episode.exam_refs : [];
+    const examLinks = element('div',undefined,'lesson-controls');
+    for (const ref of examRefs) {
+      const match = typeof ref === 'string' && ref.match(/^(2020|2023|2024|2025|2026)-0?([1-5])$/u);
+      if (!match) continue;
+      const link = element('a', match[1] + '年度 問' + match[2] + ' →');
+      link.href = '#exam';
+      link.onclick = () => { if (typeof select === 'function') select(match[1],Number(match[2])); };
+      examLinks.append(link);
+    }
+    if (examLinks.children.length) reader.append(element('p','関連する過去問','label'),examLinks);
     const id = currentKey();
     addAudio(reader, lesson, id);
     const body = detail(reader, '講義の本文を読む');
