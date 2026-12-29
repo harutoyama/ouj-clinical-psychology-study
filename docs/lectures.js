@@ -83,6 +83,17 @@ const lectureLibrary = (() => {
   }
 
   function refreshShelf() {
+    const candidates = books.flatMap(book => book.episodes.map(item => ({book,item})))
+      .filter(({book,item}) => Number.isInteger(item.priority_rank) && !record(book.id + '-' + padded(item.episode)).done)
+      .sort((a,b) => a.item.priority_rank - b.item.priority_rank);
+    const next = $('lectureNext');
+    next.replaceChildren();
+    if (candidates.length) {
+      const {book,item} = candidates[0];
+      const b = element('button', '優先順位 ' + item.priority_rank + '｜' + book.title + '：' + item.title, 'primary');
+      b.onclick = () => { selectBook(book); selectEpisode(item); };
+      next.append(element('div','次に取り組む講義','label'), b);
+    }
     $('lectureShelf').replaceChildren(...books.map(book => {
       const completed = book.episodes.filter(item => record(book.id + '-' + padded(item.episode)).done).length;
       const b = element('button', book.title + '（' + book.edition + '）');
