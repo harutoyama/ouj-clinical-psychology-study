@@ -1719,7 +1719,17 @@
           "exam_match": {
             "2026-3": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "b8de329b9cebaef83fe48f7d628a5b3cdb1792589c7302608f88057dae44464d"
         }
       ]
     },
@@ -2298,7 +2308,17 @@
             "2026-2": "supporting",
             "2025-3": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "d7f124ff9e08dd8b2721c1f34abde778e1d6bcea7bbb238bcead278d0a72892e"
         }
       ]
     }
