@@ -1134,7 +1134,17 @@
             "2023-3": "supporting",
             "2026-4": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "ad5bc76482f0841a35506814c0bfe00725b66f196dcfc5fad918ab55be3696a8"
         },
         {
           "episode": 20,
@@ -1155,7 +1165,17 @@
             "2020-1": "supporting",
             "2026-5": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "a55d568c2da461be2329ce133d4823a42a2fd32dd1503596faefb6a3deb6d30c"
         }
       ]
     },
