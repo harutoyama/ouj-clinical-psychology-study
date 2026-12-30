@@ -397,7 +397,17 @@
           "exam_match": {
             "2026-3": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.072,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "422ffa63026a5c3ae1d673f493d0192d21917e4d7c5e4d30372b7f2d72009e1b"
         },
         {
           "episode": 15,
@@ -972,7 +982,17 @@
             "2026-1": "supporting",
             "2025-4": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "dbe4c77d9b63f96bbc7f942e190c99e83993a32cbc88afcfc21d035c255e0df3"
         },
         {
           "episode": 17,
@@ -1422,7 +1442,17 @@
           "priority_tier": "C",
           "exam_refs": [],
           "exam_match": {},
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.072,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "03ee79a3fa440624c9ff3dc3815eb5d1e0f9630594be7fcc30f7a27ddf08078b"
         },
         {
           "episode": 14,
