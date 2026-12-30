@@ -345,7 +345,17 @@
           "priority_tier": "C",
           "exam_refs": [],
           "exam_match": {},
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.072,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "3e383073408d354bb1c36146d3fa259a632057938d080d16563bca67c227b16b"
         },
         {
           "episode": 13,
@@ -1347,7 +1357,17 @@
           "exam_match": {
             "2020-3": "supporting"
           },
-          "status": "planned"
+          "status": "ready",
+          "duration_seconds": 900.048,
+          "audio_voice": {
+            "engine": "VOICEVOX Nemo",
+            "version": "0.26.0",
+            "speaker_id": 10000,
+            "speaker_uuid": "7ecc7a17-1465-4b22-a3b5-842a110ff55e",
+            "name": "男声2",
+            "style": "ノーマル"
+          },
+          "audio_sha256": "21cbae18f5742957ac7450f2096648efcbd6b9c0b80f558c7db567b45dbfccee"
         },
         {
           "episode": 12,
