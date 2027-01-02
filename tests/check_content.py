@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1] / "docs"
-YEARS = (2020, 2023, 2024, 2025, 2026)
+YEARS = (2020, 2022, 2023, 2024, 2025, 2026)
 BOOKS = {"psychology", "clinical", "development", "counselling"}
 
 
@@ -116,7 +116,7 @@ def main():
             status = check_answer(year, number)
             statuses[status] = statuses.get(status,0)+1
     if args.complete_answers:
-        assert statuses == {"verified":25}, statuses
+        assert statuses == {"verified":len(YEARS)*5}, statuses
     print("Answers:", statuses)
     print("Lectures:", check_lectures(args.complete_lectures))
 

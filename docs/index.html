@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="放送大学大学院 臨床心理学プログラムを目指す人のための、個人用・非公式の過去問ノート。講義と25問の600字演習。"><title>臨床心理の学習室｜講義と過去問ノート</title><link rel="stylesheet" href="./style.css?v=f3145e1d"></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="放送大学大学院 臨床心理学プログラムを目指す人のための、個人用・非公式の過去問ノート。講義と30問の600字演習。"><title>臨床心理の学習室｜講義と過去問ノート</title><link rel="stylesheet" href="./style.css?v=7ebe46bedbd9"></head>
 <body><a class="skip" href="#main">本文へ</a><header><div class="wrap top"><a class="brand" href="#home"><span class="glyph">心</span> 臨床心理の学習室</a><span class="dim">自主学習用 · 非公式</span></div></header>
 <main class="wrap" id="main"><section id="home" class="hero"><div class="eyebrow">STUDY NOTEBOOK　/　臨床心理学</div><h1>耳で学んで，<br><span>600字で考える。</span></h1><p>放送大学大学院 臨床心理学プログラムの入試に向けて。<br>講義を聞く，過去問で書く，答案を見直すための学習ノート。</p><div class="actions"><a class="btn primary" href="#exam">過去問を解く ↓</a><a class="btn" href="#lecture">講義を聴く ↓</a></div></section>
 <section class="panel" id="lecture"><div class="eyebrow">01　/　LECTURE</div><h2>講義を聴く</h2><p>身近な例で用語を学び，600字の練習問題に取り組もう。</p>
 <div id="lectureLibrary" class="lecture-library"><p id="lectureStatus" role="status">講義一覧を読み込み中…</p><div id="lectureNext"></div><div id="lectureShelf" role="group" aria-label="教科書の選択"></div><div id="lectureProgress"></div><label for="lectureEpisode">講義を選ぶ</label><select id="lectureEpisode" disabled></select><article id="lectureReader" aria-label="講義の内容" class="lesson"></article></div>
 </section>
-<section class="panel" id="exam"><div class="eyebrow">02　/　WRITING STUDIO</div><h2>過去問を解く</h2><p>全25問。年度と問題を選んでください。</p>
-<div class="progressbox"><div><b id="progressText">回答済み以上 0 / 25問</b>　<span id="reviewText"></span></div><progress id="progress" value="0" max="25"></progress></div>
+<section class="panel" id="exam"><div class="eyebrow">02　/　WRITING STUDIO</div><h2>過去問を解く</h2><p>全30問。年度と問題を選んでください。</p>
+<div class="progressbox"><div><b id="progressText">回答済み以上 0 / 30問</b>　<span id="reviewText"></span></div><progress id="progress" value="0" max="30"></progress></div>
 <div id="years" role="group" aria-label="年度を選ぶ"></div><div class="grid"><aside><h3>問題一覧</h3><div id="questions" role="group" aria-label="問を選ぶ"></div></aside>
-<article class="work" id="work"><div class="eyebrow" id="questionMeta"></div><h3 id="questionTitle"></h3><p class="label">設問（要約） · 600字以内</p><p id="questionBody"></p>
+<article class="work" id="work"><div class="eyebrow" id="questionMeta"></div><h3 id="questionTitle"></h3><div id="questionReading" class="reading-links"></div><p class="label" id="questionKind">設問（要約） · 600字以内</p><p id="questionBody"></p>
 <details id="original"><summary>放送大学の出題原文</summary><div id="originalView"></div><a id="pdf" target="_blank" rel="noopener noreferrer">放送大学のサイトで見る ↗</a></details>
 <details><summary>手元の問題文をメモ</summary><label for="sourceMemo">非公開の設問メモ</label><textarea id="sourceMemo" rows="5" maxlength="20000"></textarea></details><details id="externalDetails"><summary>ほかの人の答案例</summary><div id="external"></div></details>
 <label for="answer">自分の答案</label><textarea id="answer" rows="8" maxlength="20000" placeholder="自分の言葉で書いてみよう。途中の下書きも保存されます。"></textarea><div class="split"><span id="save" role="status"></span><strong id="count">0 / 600字</strong></div>
@@ -17,4 +17,4 @@
 </article></div></section>
 <section class="panel" id="backup"><div class="eyebrow">03　/　YOUR NOTES</div><h2>ノートをバックアップ</h2><p>答案・進捗・メモはこのブラウザだけに保存され，サイトには送信されません。機種変更や別の端末での復習には，ファイルを書き出して移します。</p><div class="actions"><button id="export">ノートを書き出す</button><label class="btn" for="import">ファイルから復元</label><input id="import" type="file" accept=".json,application/json" class="file"></div><p class="dim">復元は確認後に全件を置き換えます。バックアップには自分の答案が含まれます。</p><p id="backupState" role="status"></p></section>
 <footer><strong>臨床心理の学習室</strong>　個人制作・放送大学非公式<br><a href="https://www.ouj.ac.jp/">放送大学公式サイト</a> · <a href="https://www.ouj.ac.jp/gakuin/about/past-question/">大学院入学者選考・過去の試験問題</a><p><a href="https://voicevox.hiroshiba.jp/nemo/term/">VOICEVOX Nemo</a></p></footer></main>
-<script src="./catalog.js?v=b035c9f75e0c"></script><script src="./reference.js?v=f3145e1d"></script><script src="./lectures.js?v=082a91b495c2"></script><script src="./app.js?v=e328d6c37b93"></script></body></html>
+<script src="./catalog.js?v=de98e49995cf"></script><script src="./reading-map.js?v=c09e5248e0de"></script><script src="./reading.js?v=18a45b53e816"></script><script src="./reference.js?v=6d13719fed4c"></script><script src="./lectures.js?v=3a0a506fcb4f"></script><script src="./app.js?v=6223be5fec81"></script></body></html>

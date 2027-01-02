@@ -100,6 +100,8 @@ const lectureLibrary = (() => {
       const {book,item} = candidates[0];
       const b = element('button', '優先順位 ' + item.priority_rank + '｜' + book.title + '：' + item.title, 'primary');
       b.onclick = () => { selectBook(book); selectEpisode(item); };
+      const ref=readingGuide.brief('lectures',book.id+'-'+padded(item.episode));
+      if(ref)b.append(element('small',ref,'next-reading'));
       next.append(element('div','次に取り組む講義','label'), b);
     }
     $('lectureShelf').replaceChildren(...books.map(book => {
@@ -125,7 +127,8 @@ const lectureLibrary = (() => {
     intro.value = '';
     select.replaceChildren(intro, ...chosen.episodes.map(e => {
       const priority = ['A','B','C'].includes(e.priority_tier) ? '［' + e.priority_tier + '］' : '';
-      const option = element('option', '第' + e.episode + '回　' + priority + e.title +
+      const ref=readingGuide.brief('lectures',chosen.id+'-'+padded(e.episode));
+      const option = element('option', '第' + e.episode + '回　' + (ref ? ref + '｜' : '') + priority + e.title +
         (record(chosen.id + '-' + padded(e.episode)).done ? '（済）' : ''));
       option.value = String(e.episode);
       return option;
@@ -239,6 +242,9 @@ const lectureLibrary = (() => {
     const reader = $('lectureReader');
     reader.replaceChildren(element('div','第' + lesson.episode + '回　/　' + lesson.chapter,'eyebrow'),
       element('h3', lesson.title));
+    const reading=element('div',undefined,'reading-links');
+    readingGuide.render(reading,'lectures',currentKey());
+    reader.append(reading);
     if (['A','B','C'].includes(episode.priority_tier)) {
       const rank = Number.isInteger(episode.priority_rank) ? '（全講義の第' + episode.priority_rank + '位）' : '';
       reader.append(element('p', '学習の優先度：' + episode.priority_tier + rank, 'dim'));
@@ -246,7 +252,7 @@ const lectureLibrary = (() => {
     const examRefs = Array.isArray(episode.exam_refs) ? episode.exam_refs : [];
     const examLinks = element('div',undefined,'lesson-controls');
     for (const ref of examRefs) {
-      const match = typeof ref === 'string' && ref.match(/^(2020|2023|2024|2025|2026)-0?([1-5])$/u);
+      const match = typeof ref === 'string' && ref.match(/^(2020|2022|2023|2024|2025|2026)-0?([1-5])$/u);
       if (!match) continue;
       const link = element('a', match[1] + '年度 問' + match[2] + ' →');
       link.href = '#exam';

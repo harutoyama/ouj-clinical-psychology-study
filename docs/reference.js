@@ -107,6 +107,10 @@ const referenceAnswers = (() => {
     paragraphs(answer, data.answer);
     section.append(answer);
 
+    if (validString(data.explanation)) {
+      const expl = subsection('解説');
+      paragraphs(expl, data.explanation);
+    }
     const rubric = subsection('自己採点の観点（サイト独自）');
     list(rubric, data.rubric);
     const sources = subsection('参照した資料・根拠（' + data.sources.length + '件）');

@@ -1,0 +1,55 @@
+{
+  "year": 2022,
+  "question": 3,
+  "status": "verified",
+  "answer": "確かなのは，面接後に作品が見当たらなかったことだけである．まず私自身の片づけや保管場所を確かめ，A子が無断で持ち帰ったとは決めない．こちらから触れずに待てば，A子は次に何で遊ぶか，作品についていつどう話すかを自分で決められる．疑われたと感じさせずにすむ一方，A子が大切な変化に気づいてほしかったときには，「先生は覚えていない」と感じ，別れや心配を一緒に扱う機会を失う．\n\n言及するなら，まず「前に作った『けがをした子ウサギ』，お部屋を片づけたときには見つからなかったよ」と事実を伝えて待つ．仮にA子が「おうちにいる」と遊びを続けたら，「けがをした子をひとりにせず，おうちでもそばで守っていたかったのかな」と，作品を守りたい存在，持ち帰りを世話の続きと捉えた一つの仮説として返す．違うと言えばその言葉を優先し，答えを求め続けない．\n\n作品を覚えてもらえた安心が生まれ，別れがたい気持ちを遊びの中で表し直せることが長所である．反面，早い解釈は本人の物語を狭め，持ち物を調べられたような恥や警戒を招く．逆にA子が別の遊びに夢中なら，子ウサギを話題に戻すことより，目の前の遊びに応じる．今の関係と子どもの反応に合わせ，保管の取り決めが必要なら，象徴の解釈とは別に一緒に確かめる．",
+  "explanation": "三つの要求を順に扱う．作品の不在は観察，持ち帰りは未確認，ウサギの意味は仮説である．本人の応答に応じて仮説を撤回できる声かけにすると，追及と臨床的な言及の違いが表れる．",
+  "character_count": 531,
+  "rubric": [
+    "わかっている事実と，持ち帰ったという推測を区別したか．",
+    "言及しない長所と短所をA子の遊びと関係に即して述べたか．",
+    "作品の象徴的意味と持ち帰りの意味を，A子が否定・修正できる実際の言葉で例示したか．",
+    "言及の長所・短所，反応に応じ解釈を引き下げる判断を示したか．"
+  ],
+  "sources": [
+    {
+      "id": "Q",
+      "title": "放送大学大学院 2022年度 臨床心理学プログラム筆記試験問題",
+      "url": "https://www.ouj.ac.jp/doc/gakuin/about/2022rinsyo.pdf#page=2",
+      "locator": "公式PDF第2頁（紙面1頁），第3問",
+      "supports": "提供された問題写真と公式PDFを目視照合．設問の指定と600字以内の条件．"
+    },
+    {
+      "id": "S1",
+      "title": "University of North Texas，Center for Play Therapy",
+      "url": "https://cpt.unt.edu/about-play-therapy/child-centered-play-therapy",
+      "locator": "Child-Centered Play Therapy",
+      "supports": "受容・共感的な関係の中で，遊びや象徴を通して子ども自身が体験と感情を扱う．"
+    },
+    {
+      "id": "S2",
+      "title": "Australian Psychological Society「Play therapy: Working creatively with children」",
+      "url": "https://psychology.org.au/professional-resources/play-therapy-working-creatively-with-children",
+      "locator": "Axline’s principles of play therapy",
+      "supports": "本人が遊びや表現を選ぶ過程を支持する原則．ウサギの具体的な意味は，出典の断定でなく本問への仮説例．"
+    }
+  ],
+  "public_answer_comparison": [
+    {
+      "title": "ろばみみ「過去問にチャレンジ」（2022年8月11日）",
+      "url": "https://note.com/robamimim/n/nc2d0e34ce9b9",
+      "summary": "公開答案とは子どもが物語を展開できることを重視する点が共通する．ここでは持ち帰りを前提にせず，子どもの反応を待つ例とした．"
+    }
+  ],
+  "verification": {
+    "rounds": 4,
+    "notes": [
+      "提供写真と公式PDFを目視照合し，設問要求を点検した．",
+      "答案と参照資料の対応を照合した．",
+      "独立レビューで問題写真・公式PDFの設問要求、説明の正確さと600字制限を照合した．公式の模範解答ではない．",
+      "別の独立AI査読者が原文と答案を再照合した．専門家による査読は未実施．"
+    ],
+    "human_expert_reviewed": false,
+    "answer_sha256": "8ce15220467ed9a532d501a8101b33063246e52e8cf575cb27254c159131f75f"
+  }
+}

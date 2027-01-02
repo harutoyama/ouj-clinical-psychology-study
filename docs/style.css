@@ -5,3 +5,5 @@
 #lectureNext:not(:empty){margin:.6rem 0 1.1rem}#lectureNext button{width:100%;text-align:left;line-height:1.5}
 
 #questionBody{font-size:1.08rem;line-height:1.85}#originalView iframe{display:block;width:100%;height:clamp(16rem,66vh,46rem);border:1px solid var(--border);margin:.65rem 0}#original summary{font-weight:600}
+
+.reading-links{padding:.55rem .8rem;margin:.4rem 0 1rem;border-left:2px solid var(--gold);background:var(--card);font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}.reading-links:empty{display:none}.reading-links p{margin:0}.reading-links p+p{margin-top:.3rem}.reading-links .label{font-size:.73rem;margin-bottom:.25rem}.next-reading{display:block;font-weight:500}#questionBody{white-space:pre-line}

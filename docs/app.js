@@ -3,7 +3,7 @@ const el=id=>document.getElementById(id), statuses={todo:'未着手',draft:'下�
 const key='ouj-study.notes.v1', ids=Object.keys(CATALOG).flatMap(y=>CATALOG[y].qs.map((_,i)=>y+'-'+(i+1)));
 let records={}, year='2026', q=1, readonly=false;
 const id=()=>year+'-'+q, empty=()=>({answer:'',notes:'',sourceMemo:'',stage:'todo'}), record=()=>records[id()]||empty();
-const questionPdf=(y,n)=>CATALOG[y].pdf+'#page='+((y==='2026'&&n>=4)?3:2);
+const questionPdf=(y,n)=>CATALOG[y].pdf ? CATALOG[y].pdf+'#page='+((y==='2026'&&n>=4)?3:2) : null;
 function txt(tag,str){const a=document.createElement(tag);a.textContent=str;return a}
 function dataValid(data){
  if(!data||typeof data!=='object'||Array.isArray(data))throw Error();
@@ -15,26 +15,30 @@ function persist(){if(readonly){el('save').textContent='端末に保存できま
 function makeBtn(label,pressed,on){const b=txt('button',label);b.setAttribute('aria-pressed',String(pressed));b.onclick=on;return b;}
 function renderNav(){
  el('years').replaceChildren(...Object.keys(CATALOG).map(y=>makeBtn(y+'年度',y===year,()=>select(y,1))));
- el('questions').replaceChildren(...CATALOG[year].qs.map(([title],i)=>{const n=i+1,b=makeBtn('問'+n+'　'+title,n===q,()=>select(year,n));b.append(txt('small',statuses[(records[year+'-'+n]||empty()).stage]));return b;}));
+ el('questions').replaceChildren(...CATALOG[year].qs.map(([title],i)=>{const n=i+1,b=makeBtn('問'+n+'　'+title,n===q,()=>select(year,n));const ref=readingGuide.brief('questions',year+'-'+n,true);if(ref)b.append(txt('small',ref));b.append(txt('small',statuses[(records[year+'-'+n]||empty()).stage]));return b;}));
  const stages=Object.values(records).map(e=>e.stage),done=stages.filter(s=>['answered','reviewed'].includes(s)).length;
- el('progress').value=done;el('progressText').textContent='回答済み以上 '+done+' / 25問';el('reviewText').textContent='うち復習済み '+stages.filter(s=>s==='reviewed').length+'問';
+ el('progress').max=ids.length;el('progress').value=done;el('progressText').textContent='回答済み以上 '+done+' / '+ids.length+'問';el('reviewText').textContent='うち復習済み '+stages.filter(s=>s==='reviewed').length+'問';
 }
 function addLink(parent,label,href){const a=txt('a',label);a.href=href;a.target='_blank';a.rel='noopener noreferrer';const p=txt('p','');p.append(a);parent.append(p)}
 function modelLinks(){const p=el('external');p.replaceChildren();if(year==='2024')addLink(p,'個人による全5問の解答例・解説（note） ↗','https://note.com/tatsuyamatsuda/n/n47e0279c14c3');if(year==='2024'&&q===1)addLink(p,'同じ執筆者による問1の別解説 ↗','https://note.com/tatsuyamatsuda/n/n30becfc6d92b');if(year==='2020'&&q===2)addLink(p,'個人による解答例（600字超。構成の参考） ↗','https://note.com/robamimim/n/n8c6372043bb0');if(year==='2020'&&q===5)addLink(p,'個人ブログによる問5の解答例 ↗','https://clinicalpsy.hatenadiary.com/entry/2022/11/13/164620');el('externalDetails').hidden=!p.children.length;}
 
 function showOriginal(){
  const view=el('originalView'), link=el('pdf');
- if(!el('original').open){view.replaceChildren();return;}
+ if(el('original').hidden||!el('original').open){view.replaceChildren();return;}
  const frame=view.firstElementChild;
  if(frame && frame.getAttribute('src')===link.href){frame.title=year+'年度 問'+q+' 放送大学の出題原文';return;}
  const next=document.createElement('iframe');next.title=year+'年度 問'+q+' 放送大学の出題原文';next.referrerPolicy='no-referrer';next.src=link.href;view.replaceChildren(next);
 }
 el('original').addEventListener('toggle',showOriginal);
 function count(){const v=el('answer').value;const non=Array.from(v.replace(/[A-Za-zＡ-Ｚａ-ｚ\n\r]/gu,'')).length;const latin=(v.match(/[A-Za-zＡ-Ｚａ-ｚ]+/gu)||[]).reduce((a,s)=>a+Math.ceil(s.length/2),0);const n=non+latin;el('count').textContent=n+' / 600字（目安）';el('count').classList.toggle('warn',n>600);}
-function select(y,n){year=y;q=n;try{localStorage.setItem(key+'.last',id())}catch{}const [title,body]=CATALOG[y].qs[n-1];el('questionTitle').textContent=title;el('questionMeta').textContent=y+'年度　/　問'+n;el('questionBody').textContent=body;el('pdf').href=questionPdf(y,n);showOriginal();const r=record();el('answer').value=r.answer;el('notes').value=r.notes;el('sourceMemo').value=r.sourceMemo||'';el('stage').value=r.stage;el('save').textContent=readonly?'端末保存を利用できません。':records[id()]?'この端末の記録':'この端末だけに保存';el('copyState').textContent='';el('copyFallback').hidden=true;count();renderNav();modelLinks();referenceAnswers.load(y,n);}
+function select(y,n){year=y;q=n;try{localStorage.setItem(key+'.last',id())}catch{}const [title,body]=CATALOG[y].qs[n-1];el('questionTitle').textContent=title;el('questionMeta').textContent=y+'年度　/　問'+n;el('questionBody').textContent=body;const pdf=questionPdf(y,n);el('questionKind').textContent=CATALOG[y].transcribed?'設問（原文） · 600字以内':'設問（要約） · 600字以内';el('original').hidden=!pdf;if(pdf)el('pdf').href=pdf;else el('pdf').removeAttribute('href');showOriginal();readingGuide.render(el('questionReading'),'questions',id());const r=record();el('answer').value=r.answer;el('notes').value=r.notes;el('sourceMemo').value=r.sourceMemo||'';el('stage').value=r.stage;el('save').textContent=readonly?'端末保存を利用できません。':records[id()]?'この端末の記録':'この端末だけに保存';el('copyState').textContent='';el('copyFallback').hidden=true;count();renderNav();modelLinks();referenceAnswers.load(y,n);}
 function edit(which){let r=record();r[which]=el(which).value;if(which==='answer'&&r.answer&&r.stage==='todo')r.stage='draft';records[id()]=r;el('stage').value=r.stage;persist();count();renderNav();}
 ['answer','notes','sourceMemo'].forEach(f=>el(f).addEventListener('input',()=>edit(f)));el('stage').onchange=()=>edit('stage');
-el('copy').onclick=async()=>{const r=record(), [title,body]=CATALOG[year].qs[q-1];if(!r.answer.trim()){el('copyState').textContent='先に自分の答案を書いてください。';return}const prompt=[
+el('copy').onclick=async()=>{const r=record(), [title,body]=CATALOG[year].qs[q-1];if(!r.answer.trim()){el('copyState').textContent='先に自分の答案を書いてください。';return}const prompt=CATALOG[year].transcribed ? [
+'放送大学大学院・臨床心理学の記述練習です。以下の設問と私の答案を照合し、要求の充足・専門知識の正確さ・論理・600字制限（英字2字で1マス）を確認してください。',
+'【年度・問】'+year+'年度 問'+q+'　'+title,'【設問（原文）】',body,'【私の答案】',r.answer,
+'良かった点を一つ、修正点を優先順に二つまで示してください。根拠が不明なら明記し、公式の正答・点数・合否と称さないでください。'
+].join('\n') : [
 '放送大学大学院・臨床心理学の記述練習です。まず公式PDFの該当する年度・問の原本を開き，設問の要求（指示語，指定数，条件，事例，文字数）を確認してください。',
 '【年度・問】'+year+'年度 問'+q+'　'+title,
 '【公式PDF（該当ページ）】'+questionPdf(year,q),

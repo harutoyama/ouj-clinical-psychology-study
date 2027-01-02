@@ -21,7 +21,7 @@ with sync_playwright() as p, TemporaryDirectory() as tmp:
         page.goto(url)
         expect(page.get_by_role("heading",name="過去問を解く")).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-        for year in (2020, 2023, 2024, 2025, 2026):
+        for year in (2020, 2022, 2023, 2024, 2025, 2026):
             page.locator("#years button", has_text=str(year)).click()
             assert page.locator("#questions button").count()==5
             for n in range(5):
@@ -58,11 +58,11 @@ with sync_playwright() as p, TemporaryDirectory() as tmp:
         expect(page.locator("audio")).to_have_count(1)
         page.wait_for_function("document.querySelector('#lectureReader audio').duration>810")
         assert 810 < media.evaluate("a=>a.duration") < 990
-        assert media.evaluate("a=>a.src").endswith("/lectures/psychology/01.mp3")
+        assert media.evaluate("a=>a.src").split("?")[0].endswith("/lectures/psychology/01.mp3")
         page.locator("#lectureReader").get_by_role("combobox",name="再生速度").select_option("1.5")
         assert media.evaluate("a=>a.playbackRate")==1.5
         assert not errors, errors
         page.close()
     browser.close()
-print("Passed: 25 question views, mobile/desktop, notes persistence and backup roundtrip, copy fallback, audio loading and speed.")
+print("Passed: 30 question views, mobile/desktop, notes persistence and backup roundtrip, copy fallback, audio loading and speed.")
 
